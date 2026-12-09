@@ -1,6 +1,0 @@
-[
-  {"id": "d-lesson", "kind": "lessons", "target": 1, "xp": 15, "title": {"kk": "1 сабақты аяқтаңыз", "ru": "Пройдите 1 урок", "en": "Complete 1 lesson"}},
-  {"id": "d-questions", "kind": "questions", "target": 5, "xp": 15, "title": {"kk": "5 сұраққа жауап беріңіз", "ru": "Ответьте на 5 вопросов", "en": "Answer 5 questions"}},
-  {"id": "d-quiz", "kind": "quizzes", "target": 1, "xp": 10, "title": {"kk": "1 тестті аяқтаңыз", "ru": "Пройдите 1 тест", "en": "Finish 1 quiz"}},
-  {"id": "d-cards", "kind": "cards", "target": 5, "xp": 10, "title": {"kk": "5 карточканы қайталаңыз", "ru": "Повторите 5 карточек", "en": "Review 5 flashcards"}}
-]

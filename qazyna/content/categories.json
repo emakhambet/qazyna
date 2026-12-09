@@ -1,8 +1,0 @@
-[
-  {"id":"math","icon":"➗","title":{"kk":"Математика","ru":"Математика","en":"Mathematics"},"description":{"kk":"Сандар, есептер және логика.","ru":"Числа, задачи и логика.","en":"Numbers, problems and logic."}},
-  {"id":"cs","icon":"💻","title":{"kk":"Информатика","ru":"Информатика","en":"Computer Science"},"description":{"kk":"Алгоритмдер, бағдарламалау, цифрлық дағдылар.","ru":"Алгоритмы, программирование, цифровые навыки.","en":"Algorithms, programming, digital skills."}},
-  {"id":"languages","icon":"🗣️","title":{"kk":"Тілдер","ru":"Языки","en":"Languages"},"description":{"kk":"Қазақ, орыс және ағылшын тілдері.","ru":"Казахский, русский и английский языки.","en":"Kazakh, Russian and English."}},
-  {"id":"science","icon":"🔬","title":{"kk":"Жаратылыстану","ru":"Естественные науки","en":"Natural Sciences"},"description":{"kk":"Физика, химия, биология.","ru":"Физика, химия, биология.","en":"Physics, chemistry, biology."}},
-  {"id":"history","icon":"🏛️","title":{"kk":"Тарих және қоғам","ru":"История и общество","en":"History & Society"},"description":{"kk":"Өткенді түсініп, бүгінді сезіну.","ru":"Понять прошлое, чтобы понимать настоящее.","en":"Understand the past to understand today."}},
-  {"id":"personal","icon":"🌱","title":{"kk":"Жеке даму","ru":"Личностное развитие","en":"Personal Development"},"description":{"kk":"Оқу әдістері және өзін-өзі дамыту.","ru":"Методы обучения и саморазвитие.","en":"Study methods and self-growth."}}
-]
