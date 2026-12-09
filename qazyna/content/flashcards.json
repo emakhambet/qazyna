@@ -1,0 +1,12 @@
+[
+  {"id": "en-basic-words", "category": "languages",
+   "title": {"kk": "Ағылшын сөздері: негізгі", "ru": "Английские слова: базовые", "en": "English words: basics"},
+   "cards": [
+     {"front": "book", "back": {"kk": "кітап", "ru": "книга"}},
+     {"front": "water", "back": {"kk": "су", "ru": "вода"}},
+     {"front": "friend", "back": {"kk": "дос", "ru": "друг"}},
+     {"front": "house", "back": {"kk": "үй", "ru": "дом"}},
+     {"front": "city", "back": {"kk": "қала", "ru": "город"}},
+     {"front": "school", "back": {"kk": "мектеп", "ru": "школа"}}
+   ]}
+]

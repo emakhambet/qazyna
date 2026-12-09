@@ -1,0 +1,10 @@
+{
+  "defaultLang": "kk",
+  "xpPerLevel": 100,
+  "xp": {
+    "lesson": 20,
+    "perCorrect": 5,
+    "perfectBonus": 10,
+    "flashcards": 10
+  }
+}
