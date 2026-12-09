@@ -1,0 +1,8 @@
+[
+  {"id": "first-lesson", "type": "lessons", "value": 1, "icon": "🌱", "title": {"kk": "Алғашқы қадам", "ru": "Первый шаг", "en": "First step"}, "desc": {"kk": "Бірінші сабақты аяқтаңыз", "ru": "Пройдите первый урок", "en": "Complete your first lesson"}},
+  {"id": "three-lessons", "type": "lessons", "value": 3, "icon": "📚", "title": {"kk": "Үш сабақ", "ru": "Три урока", "en": "Three lessons"}, "desc": {"kk": "3 сабақты аяқтаңыз", "ru": "Пройдите 3 урока", "en": "Complete 3 lessons"}},
+  {"id": "first-quiz", "type": "quizzes", "value": 1, "icon": "🎯", "title": {"kk": "Алғашқы тест", "ru": "Первый тест", "en": "First quiz"}, "desc": {"kk": "Бір тестті аяқтаңыз", "ru": "Пройдите один тест", "en": "Finish one quiz"}},
+  {"id": "perfect", "type": "perfect", "value": 1, "icon": "💎", "title": {"kk": "Мінсіз нәтиже", "ru": "Идеальный результат", "en": "Perfect score"}, "desc": {"kk": "Тестті қатесіз орындаңыз", "ru": "Пройдите тест без ошибок", "en": "Finish a quiz with no mistakes"}},
+  {"id": "streak-3", "type": "streak", "value": 3, "icon": "🔥", "title": {"kk": "3 күн қатарынан", "ru": "3 дня подряд", "en": "3-day streak"}, "desc": {"kk": "3 күн қатарынан оқыңыз", "ru": "Занимайтесь 3 дня подряд", "en": "Learn 3 days in a row"}},
+  {"id": "xp-100", "type": "xp", "value": 100, "icon": "👑", "title": {"kk": "100 XP", "ru": "100 XP", "en": "100 XP"}, "desc": {"kk": "100 XP жинаңыз", "ru": "Наберите 100 XP", "en": "Earn 100 XP"}}
+]

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Qazyna">
+  <!-- Placeholder logo sketch: a faceted gem. Replace this file with your final logo. -->
+  <polygon points="32,6 54,24 32,58 10,24" fill="#F5B93B"/>
+  <polygon points="32,6 44,24 32,58 20,24" fill="#FFD879"/>
+  <polygon points="10,24 54,24 44,24 20,24" fill="#14133B" opacity=".25"/>
+  <path d="M10 24h44M20 24l12 34M44 24L32 58M32 6l-12 18M32 6l12 18" fill="none" stroke="#14133B" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>
