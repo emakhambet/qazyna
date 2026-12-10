@@ -112,3 +112,8 @@ input[type="search"], select, .field { font: inherit; font-size: var(--fs-sm); c
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }
+
+/* Illustrations inside lessons */
+.fig { margin: var(--s-5) 0; max-width: 520px; }
+.fig img { display: block; width: 100%; height: auto; border-radius: var(--radius-sm); border: 1px solid var(--border); background: #fff; }
+.fig figcaption { color: var(--muted); font-size: var(--fs-sm); margin-top: var(--s-2); }
