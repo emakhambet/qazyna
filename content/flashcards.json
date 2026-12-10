@@ -1,12 +1,175 @@
 [
-  {"id": "en-basic-words", "category": "languages",
-   "title": {"kk": "Ағылшын сөздері: негізгі", "ru": "Английские слова: базовые", "en": "English words: basics"},
-   "cards": [
-     {"front": "book", "back": {"kk": "кітап", "ru": "книга"}},
-     {"front": "water", "back": {"kk": "су", "ru": "вода"}},
-     {"front": "friend", "back": {"kk": "дос", "ru": "друг"}},
-     {"front": "house", "back": {"kk": "үй", "ru": "дом"}},
-     {"front": "city", "back": {"kk": "қала", "ru": "город"}},
-     {"front": "school", "back": {"kk": "мектеп", "ru": "школа"}}
-   ]}
+  {
+    "id": "en-basic-words",
+    "category": "languages",
+    "title": {
+      "kk": "Ағылшын сөздері: негізгі",
+      "ru": "Английские слова: базовые",
+      "en": "English words: basics"
+    },
+    "cards": [
+      {
+        "front": "book",
+        "back": {
+          "kk": "кітап",
+          "ru": "книга"
+        }
+      },
+      {
+        "front": "water",
+        "back": {
+          "kk": "су",
+          "ru": "вода"
+        }
+      },
+      {
+        "front": "friend",
+        "back": {
+          "kk": "дос",
+          "ru": "друг"
+        }
+      },
+      {
+        "front": "house",
+        "back": {
+          "kk": "үй",
+          "ru": "дом"
+        }
+      },
+      {
+        "front": "city",
+        "back": {
+          "kk": "қала",
+          "ru": "город"
+        }
+      },
+      {
+        "front": "school",
+        "back": {
+          "kk": "мектеп",
+          "ru": "школа"
+        }
+      }
+    ]
+  },
+  {
+    "id": "en-intermediate-words",
+    "category": "languages",
+    "title": {
+      "kk": "Ағылшын сөздері: орта деңгей (B1–B2)",
+      "ru": "Английские слова: средний уровень (B1–B2)",
+      "en": "English words: intermediate (B1–B2)"
+    },
+    "cards": [
+      {
+        "front": "achieve",
+        "back": {
+          "kk": "қол жеткізу",
+          "ru": "достигать"
+        }
+      },
+      {
+        "front": "improve",
+        "back": {
+          "kk": "жақсарту",
+          "ru": "улучшать"
+        }
+      },
+      {
+        "front": "available",
+        "back": {
+          "kk": "қолжетімді",
+          "ru": "доступный"
+        }
+      },
+      {
+        "front": "environment",
+        "back": {
+          "kk": "қоршаған орта",
+          "ru": "окружающая среда"
+        }
+      },
+      {
+        "front": "opportunity",
+        "back": {
+          "kk": "мүмкіндік",
+          "ru": "возможность"
+        }
+      },
+      {
+        "front": "responsible",
+        "back": {
+          "kk": "жауапты",
+          "ru": "ответственный"
+        }
+      },
+      {
+        "front": "experience",
+        "back": {
+          "kk": "тәжірибе",
+          "ru": "опыт"
+        }
+      },
+      {
+        "front": "decision",
+        "back": {
+          "kk": "шешім",
+          "ru": "решение"
+        }
+      }
+    ]
+  },
+  {
+    "id": "en-advanced-words",
+    "category": "languages",
+    "title": {
+      "kk": "Ағылшын сөздері: күрделі (C1)",
+      "ru": "Английские слова: продвинутый уровень (C1)",
+      "en": "English words: advanced (C1)"
+    },
+    "cards": [
+      {
+        "front": "ambiguous",
+        "back": {
+          "kk": "екіұшты",
+          "ru": "неоднозначный"
+        }
+      },
+      {
+        "front": "resilient",
+        "back": {
+          "kk": "төзімді",
+          "ru": "устойчивый, жизнестойкий"
+        }
+      },
+      {
+        "front": "meticulous",
+        "back": {
+          "kk": "өте мұқият",
+          "ru": "дотошный, очень тщательный"
+        }
+      },
+      {
+        "front": "inevitable",
+        "back": {
+          "kk": "болмай қоймайтын",
+          "ru": "неизбежный"
+        }
+      },
+      {
+        "front": "ubiquitous",
+        "back": {
+          "kk": "барлық жерде кездесетін",
+          "ru": "вездесущий"
+        }
+      },
+      {
+        "front": "eloquent",
+        "back": {
+          "kk": "шешен",
+          "ru": "красноречивый"
+        }
+      }
+    ]
+  }
 ]

@@ -31,11 +31,26 @@
   "filter.category": "Filter by category",
   "filter.all": "All",
   "filter.none": "Nothing found.",
-  "count.lessons": { "one": "{n} lesson", "other": "{n} lessons" },
-  "count.questions": { "one": "{n} question", "other": "{n} questions" },
-  "count.cards": { "one": "{n} card", "other": "{n} cards" },
-  "count.courses": { "one": "{n} course", "other": "{n} courses" },
-  "count.articles": { "one": "{n} article", "other": "{n} articles" },
+  "count.lessons": {
+    "one": "{n} lesson",
+    "other": "{n} lessons"
+  },
+  "count.questions": {
+    "one": "{n} question",
+    "other": "{n} questions"
+  },
+  "count.cards": {
+    "one": "{n} card",
+    "other": "{n} cards"
+  },
+  "count.courses": {
+    "one": "{n} course",
+    "other": "{n} courses"
+  },
+  "count.articles": {
+    "one": "{n} article",
+    "other": "{n} articles"
+  },
   "min": "{n} min",
   "bar.label": "Progress",
   "course.lessons": "Lessons",
@@ -101,5 +116,8 @@
   "footer.sample": "The learning materials on this site are demonstration samples. Check them for accuracy before publishing.",
   "footer.rights": "© {year} Qazyna. All rights reserved.",
   "notfound.title": "Page not found",
-  "notfound.text": "This page does not exist. Go back to the home page."
+  "notfound.text": "This page does not exist. Go back to the home page.",
+  "quiz.levelA": "A — basic",
+  "quiz.levelB": "B — medium",
+  "quiz.levelC": "C — advanced"
 }

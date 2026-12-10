@@ -16,6 +16,7 @@ export function runQuiz(el, course) {
     el.innerHTML = `
       <p class="meta">${esc(t('quiz.progress', { current: i + 1, total: qs.length }))}</p>
       ${bar(i, qs.length)}
+      ${q.level ? `<p class="meta"><span class="badge gold">${esc(t('quiz.level' + q.level))}</span></p>` : ''}
       <h2 id="qt" tabindex="-1">${esc(tr(q.q))}</h2>
       <div class="options" role="group" aria-labelledby="qt">
         ${opts.map((o, k) => `<button type="button" class="opt" data-k="${k}">${esc(o.label)}</button>`).join('')}

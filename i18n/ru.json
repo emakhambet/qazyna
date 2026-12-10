@@ -31,11 +31,36 @@
   "filter.category": "Фильтр по категории",
   "filter.all": "Все",
   "filter.none": "Ничего не найдено.",
-  "count.lessons": { "one": "{n} урок", "few": "{n} урока", "many": "{n} уроков", "other": "{n} урока" },
-  "count.questions": { "one": "{n} вопрос", "few": "{n} вопроса", "many": "{n} вопросов", "other": "{n} вопроса" },
-  "count.cards": { "one": "{n} карточка", "few": "{n} карточки", "many": "{n} карточек", "other": "{n} карточки" },
-  "count.courses": { "one": "{n} курс", "few": "{n} курса", "many": "{n} курсов", "other": "{n} курса" },
-  "count.articles": { "one": "{n} статья", "few": "{n} статьи", "many": "{n} статей", "other": "{n} статьи" },
+  "count.lessons": {
+    "one": "{n} урок",
+    "few": "{n} урока",
+    "many": "{n} уроков",
+    "other": "{n} урока"
+  },
+  "count.questions": {
+    "one": "{n} вопрос",
+    "few": "{n} вопроса",
+    "many": "{n} вопросов",
+    "other": "{n} вопроса"
+  },
+  "count.cards": {
+    "one": "{n} карточка",
+    "few": "{n} карточки",
+    "many": "{n} карточек",
+    "other": "{n} карточки"
+  },
+  "count.courses": {
+    "one": "{n} курс",
+    "few": "{n} курса",
+    "many": "{n} курсов",
+    "other": "{n} курса"
+  },
+  "count.articles": {
+    "one": "{n} статья",
+    "few": "{n} статьи",
+    "many": "{n} статей",
+    "other": "{n} статьи"
+  },
   "min": "{n} мин",
   "bar.label": "Прогресс",
   "course.lessons": "Уроки",
@@ -101,5 +126,8 @@
   "footer.sample": "Учебные материалы на сайте — демонстрационные образцы. Проверьте их точность перед публикацией.",
   "footer.rights": "© {year} Qazyna. Все права защищены.",
   "notfound.title": "Страница не найдена",
-  "notfound.text": "Такой страницы нет. Вернитесь на главную."
+  "notfound.text": "Такой страницы нет. Вернитесь на главную.",
+  "quiz.levelA": "A — базовый",
+  "quiz.levelB": "B — средний",
+  "quiz.levelC": "C — сложный"
 }
