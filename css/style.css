@@ -28,7 +28,7 @@ a { color: var(--accent); text-underline-offset: 3px; }
 .nav a:hover { background: var(--card); }
 .nav a[aria-current="page"] { background: var(--btn); color: var(--btn-ink); }
 .tools { display: flex; align-items: center; gap: var(--s-2); flex-wrap: wrap; }
-.search { display: flex; }
+.search { display: flex; gap: var(--s-2); }
 input[type="search"], select, .field { font: inherit; font-size: var(--fs-sm); color: var(--text); background: var(--bg-2); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: var(--s-2) var(--s-3); min-height: 44px; }
 .menu-btn { display: none; }
 .xp-chip { text-decoration: none; color: var(--text); border: 1px solid var(--border); background: var(--card); border-radius: 999px; padding: var(--s-2) var(--s-3); font-size: var(--fs-sm); font-weight: 600; min-height: 44px; display: inline-flex; align-items: center; }

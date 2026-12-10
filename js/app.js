@@ -39,7 +39,8 @@ function renderHeader(path) {
     </nav>
     <div class="tools">
       <form class="search" id="search" role="search"><label class="sr" for="q">${esc(t('search.label'))}</label>
-        <input type="search" id="q" placeholder="${esc(t('search.placeholder'))}"></form>
+        <input type="search" id="q" placeholder="${esc(t('search.placeholder'))}">
+        <button type="submit" class="icon-btn" aria-label="${esc(t('search.label'))}">🔍</button></form>
       <a class="xp-chip" href="#/progress">${esc(t('level', { n: lv.level }))} · ${store.state.xp} XP</a>
       <label class="sr" for="lang">${esc(t('lang.label'))}</label>
       <select id="lang">${LANGS.map((l) => `<option value="${l}" ${l === getLang() ? 'selected' : ''}>${NAMES[l]}</option>`).join('')}</select>

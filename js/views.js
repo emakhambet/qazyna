@@ -9,6 +9,7 @@ import { runQuiz, runCards } from './practice.js';
 
 const allText = (o) => (typeof o === 'string' ? o : Object.values(o || {}).join(' ')).toLowerCase();
 const catTitle = (id) => tr(C.getCategory(id)?.title);
+const bodyText = (c) => Object.values(c || {}).flat().map((b) => [].concat(b.x).join(' ')).join(' ').toLowerCase();
 const lessonDone = (c, l) => !!store.state.lessons[`${c.id}/${l.id}`];
 const doneCount = (c) => c.lessons.filter((l) => lessonDone(c, l)).length;
 
@@ -242,10 +243,10 @@ export function search(_, q) {
   if (term) {
     C.courses.forEach((c) => {
       if ((allText(c.title) + ' ' + allText(c.description)).includes(term)) hits.push([`#/course/${c.id}`, tr(c.title), t('nav.courses')]);
-      c.lessons.forEach((l) => { if (allText(l.title).includes(term)) hits.push([`#/lesson/${c.id}/${l.id}`, tr(l.title), tr(c.title)]); });
+      c.lessons.forEach((l) => { if ((allText(l.title) + ' ' + bodyText(l.content)).includes(term)) hits.push([`#/lesson/${c.id}/${l.id}`, tr(l.title), tr(c.title)]); });
     });
-    C.library.forEach((a) => { if ((allText(a.title) + ' ' + allText(a.summary)).includes(term)) hits.push([`#/article/${a.id}`, tr(a.title), t('nav.library')]); });
-    C.decks.forEach((d) => { if (allText(d.title).includes(term)) hits.push([`#/flashcards/${d.id}`, tr(d.title), t('practice.flashcards')]); });
+    C.library.forEach((a) => { if ((allText(a.title) + ' ' + allText(a.summary) + ' ' + bodyText(a.content)).includes(term)) hits.push([`#/article/${a.id}`, tr(a.title), t('nav.library')]); });
+    C.decks.forEach((d) => { if ((allText(d.title) + ' ' + d.cards.map((x) => allText(x.front) + ' ' + allText(x.back)).join(' ')).includes(term)) hits.push([`#/flashcards/${d.id}`, tr(d.title), t('practice.flashcards')]); });
   }
   return {
     title: t('search.title', { q: q.q || '' }),
