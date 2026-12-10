@@ -119,5 +119,6 @@
   "notfound.text": "This page does not exist. Go back to the home page.",
   "quiz.levelA": "A — basic",
   "quiz.levelB": "B — medium",
-  "quiz.levelC": "C — advanced"
+  "quiz.levelC": "C — advanced",
+  "lesson.practice": "Practice this topic ({n})"
 }

@@ -110,7 +110,7 @@ export function lesson({ cid, lid }) {
     html: `<p class="crumbs"><a href="#/course/${esc(c.id)}">${esc(tr(c.title))}</a></p>
       <h1>${esc(tr(l.title))}</h1>${notice}
       <div class="prose">${blocks(value || [])}</div>
-      <div class="actions"><button type="button" class="btn" id="done" ${done ? 'disabled' : ''}>${esc(done ? '✓ ' + t('lesson.completed') : t('lesson.done'))}</button></div>
+      <div class="actions"><button type="button" class="btn" id="done" ${done ? 'disabled' : ''}>${esc(done ? '✓ ' + t('lesson.completed') : t('lesson.done'))}</button>${l.quiz ? `<a class="btn ghost" href="#/quiz/${esc(c.id)}/${esc(l.id)}">${esc(t('lesson.practice', { n: l.quiz.questions.length }))}</a>` : ''}</div>
       <nav class="pager" aria-label="${esc(t('course.lessons'))}">
         ${prev ? `<a class="btn ghost" href="#/lesson/${esc(c.id)}/${esc(prev.id)}">← ${esc(t('lesson.prev'))}</a>` : '<span></span>'}
         ${next ? `<a class="btn ghost" href="#/lesson/${esc(c.id)}/${esc(next.id)}">${esc(t('lesson.next'))} →</a>`
@@ -133,6 +133,16 @@ export function quiz({ cid }) {
   };
 }
 
+export function quizLesson({ cid, lid }) {
+  const c = C.getCourse(cid), l = c?.lessons.find((x) => x.id === lid);
+  if (!l?.quiz) return notFound();
+  return {
+    title: tr(l.quiz.title),
+    html: `<p class="crumbs"><a href="#/lesson/${esc(cid)}/${esc(lid)}">${esc(tr(l.title))}</a></p><h1>${esc(tr(l.quiz.title))}</h1><div class="panel" id="quiz"></div>`,
+    after: (root) => runQuiz(root.querySelector('#quiz'), c, l.quiz, `${cid}/${lid}`),
+  };
+}
+
 export function flashcards({ id }) {
   const d = C.getDeck(id);
   if (!d) return notFound();
@@ -151,6 +161,7 @@ export function practice() {
     html: `<h1>${esc(t('nav.practice'))}</h1><p class="lead">${esc(t('practice.text'))}</p>
       <h2>${esc(t('practice.quizzes'))}</h2>
       <ul class="list">${quizzes.map((c) => { const r = store.state.quizzes[c.id]; return row(`#/quiz/${c.id}`, tr(c.quiz.title), r ? t('practice.best', { score: r.best, total: r.total }) : t('practice.new')); }).join('')}</ul>
+      <ul class="list">${C.courses.flatMap((c) => c.lessons.filter((l) => l.quiz).map((l) => { const r = store.state.quizzes[`${c.id}/${l.id}`]; return row(`#/quiz/${c.id}/${l.id}`, tr(l.quiz.title), r ? t('practice.best', { score: r.best, total: r.total }) : t('practice.new')); })).join('')}</ul>
       <h2>${esc(t('practice.flashcards'))}</h2>
       <ul class="list">${C.decks.map((d) => row(`#/flashcards/${d.id}`, tr(d.title), t('count.cards', { n: d.cards.length }))).join('')}</ul>`,
   };

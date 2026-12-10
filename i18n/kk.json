@@ -104,5 +104,6 @@
   "notfound.text": "Мұндай бет жоқ. Басты бетке оралыңыз.",
   "quiz.levelA": "A — негізгі",
   "quiz.levelB": "B — орта",
-  "quiz.levelC": "C — күрделі"
+  "quiz.levelC": "C — күрделі",
+  "lesson.practice": "Тақырып бойынша практика ({n})"
 }

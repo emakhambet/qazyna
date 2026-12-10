@@ -4,8 +4,8 @@ import { esc, bar } from './ui.js';
 import * as game from './game.js';
 
 // Quiz question types: "choice" (options + answer index) and "tf" (answer true/false).
-export function runQuiz(el, course) {
-  const qs = course.quiz.questions;
+export function runQuiz(el, course, quiz = course.quiz, key = course.id) {
+  const qs = quiz.questions;
   let i = 0, score = 0;
 
   function show() {
@@ -45,7 +45,7 @@ export function runQuiz(el, course) {
   }
 
   function finish() {
-    const gain = game.recordQuiz(course.id, score, qs.length);
+    const gain = game.recordQuiz(key, score, qs.length);
     el.innerHTML = `
       <h2 tabindex="-1" id="res">${esc(t('quiz.result', { score, total: qs.length }))}</h2>
       <p>${esc(gain > 0 ? t('quiz.xpGained', { n: gain }) : t('quiz.noXp'))}</p>

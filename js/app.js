@@ -16,6 +16,7 @@ router.route('/courses', V.courses);
 router.route('/course/:id', V.course);
 router.route('/lesson/:cid/:lid', V.lesson);
 router.route('/quiz/:cid', V.quiz);
+router.route('/quiz/:cid/:lid', V.quizLesson);
 router.route('/flashcards/:id', V.flashcards);
 router.route('/practice', V.practice);
 router.route('/library', V.library);

@@ -129,5 +129,6 @@
   "notfound.text": "Такой страницы нет. Вернитесь на главную.",
   "quiz.levelA": "A — базовый",
   "quiz.levelB": "B — средний",
-  "quiz.levelC": "C — сложный"
+  "quiz.levelC": "C — сложный",
+  "lesson.practice": "Практика по теме ({n})"
 }
