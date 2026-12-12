@@ -1241,6 +1241,493 @@
           }
         ]
       }
+    },
+    {
+      "id": "loops",
+      "minutes": 14,
+      "title": {
+        "kk": "Циклдар",
+        "ru": "Циклы",
+        "en": "Loops"
+      },
+      "content": {
+        "kk": [
+          {
+            "t": "p",
+            "x": "Цикл әрекетті бірнеше рет қайталайды, сонда бір істі көп рет жазудың қажеті болмайды."
+          },
+          {
+            "t": "img",
+            "src": "assets/img/loop-flow.svg",
+            "alt": {
+              "kk": "Блок-схема: i <= 3 болғанша s = s + i және i = i + 1 қайталанады",
+              "ru": "Блок-схема: пока i <= 3, повторяем s = s + i и i = i + 1",
+              "en": "Flowchart: while i <= 3, repeat s = s + i and i = i + 1"
+            }
+          },
+          {
+            "t": "h",
+            "x": "for циклі"
+          },
+          {
+            "t": "code",
+            "x": "for i in range(3):\n    print(\"сәлем\")"
+          },
+          {
+            "t": "p",
+            "x": "range(3) 0, 1, 2 сандарын береді — цикл денесі 3 рет орындалады. Санау нөлден басталады: range(n) — 0-ден n−1-ге дейін."
+          },
+          {
+            "t": "h",
+            "x": "Қосындыны жинау"
+          },
+          {
+            "t": "code",
+            "x": "s = 0\nfor i in range(1, 5):\n    s = s + i\nprint(s)   # 10"
+          },
+          {
+            "t": "p",
+            "x": "range(1, 5) 1, 2, 3, 4 береді; қосынды 1+2+3+4 = 10. Оң жақ шекара кірмейді."
+          },
+          {
+            "t": "h",
+            "x": "while циклі"
+          },
+          {
+            "t": "code",
+            "x": "n = 1\nwhile n < 100:\n    n = n * 2\nprint(n)   # 128"
+          },
+          {
+            "t": "p",
+            "x": "Шарт ақиқат болғанша дене қайталанады. while циклін тоқтауға «жеткізу» керек: n мәні өзгеріп отыруы тиіс."
+          },
+          {
+            "t": "tip",
+            "x": "Жиі қате: while ішінде айнымалыны өзгертуді ұмыту — шексіз цикл шығады. Тағы бір қате: range(5) 5-ті қамтиды деп ойлау — жоқ, тек 0…4."
+          }
+        ],
+        "ru": [
+          {
+            "t": "p",
+            "x": "Цикл повторяет действие несколько раз, чтобы не писать одно и то же много раз."
+          },
+          {
+            "t": "img",
+            "src": "assets/img/loop-flow.svg",
+            "alt": {
+              "kk": "Блок-схема: i <= 3 болғанша s = s + i және i = i + 1 қайталанады",
+              "ru": "Блок-схема: пока i <= 3, повторяем s = s + i и i = i + 1",
+              "en": "Flowchart: while i <= 3, repeat s = s + i and i = i + 1"
+            }
+          },
+          {
+            "t": "h",
+            "x": "Цикл for"
+          },
+          {
+            "t": "code",
+            "x": "for i in range(3):\n    print(\"привет\")"
+          },
+          {
+            "t": "p",
+            "x": "range(3) даёт числа 0, 1, 2 — тело цикла выполнится 3 раза. Счёт начинается с нуля: range(n) — от 0 до n−1."
+          },
+          {
+            "t": "h",
+            "x": "Накопление суммы"
+          },
+          {
+            "t": "code",
+            "x": "s = 0\nfor i in range(1, 5):\n    s = s + i\nprint(s)   # 10"
+          },
+          {
+            "t": "p",
+            "x": "range(1, 5) даёт 1, 2, 3, 4; сумма 1+2+3+4 = 10. Правая граница не входит."
+          },
+          {
+            "t": "h",
+            "x": "Цикл while"
+          },
+          {
+            "t": "code",
+            "x": "n = 1\nwhile n < 100:\n    n = n * 2\nprint(n)   # 128"
+          },
+          {
+            "t": "p",
+            "x": "Пока условие истинно, тело повторяется. Цикл while нужно «вести к остановке»: значение n должно меняться."
+          },
+          {
+            "t": "tip",
+            "x": "Частая ошибка: забыть изменить переменную внутри while — получится бесконечный цикл. Ещё одна: думать, что range(5) включает 5 — нет, только 0…4."
+          }
+        ],
+        "en": [
+          {
+            "t": "p",
+            "x": "A loop repeats an action several times so you do not have to write the same thing many times."
+          },
+          {
+            "t": "img",
+            "src": "assets/img/loop-flow.svg",
+            "alt": {
+              "kk": "Блок-схема: i <= 3 болғанша s = s + i және i = i + 1 қайталанады",
+              "ru": "Блок-схема: пока i <= 3, повторяем s = s + i и i = i + 1",
+              "en": "Flowchart: while i <= 3, repeat s = s + i and i = i + 1"
+            }
+          },
+          {
+            "t": "h",
+            "x": "The for loop"
+          },
+          {
+            "t": "code",
+            "x": "for i in range(3):\n    print(\"hello\")"
+          },
+          {
+            "t": "p",
+            "x": "range(3) gives the numbers 0, 1, 2, so the loop body runs 3 times. Counting starts at zero: range(n) goes from 0 to n−1."
+          },
+          {
+            "t": "h",
+            "x": "Collecting a sum"
+          },
+          {
+            "t": "code",
+            "x": "s = 0\nfor i in range(1, 5):\n    s = s + i\nprint(s)   # 10"
+          },
+          {
+            "t": "p",
+            "x": "range(1, 5) gives 1, 2, 3, 4; the sum 1+2+3+4 = 10. The right bound is not included."
+          },
+          {
+            "t": "h",
+            "x": "The while loop"
+          },
+          {
+            "t": "code",
+            "x": "n = 1\nwhile n < 100:\n    n = n * 2\nprint(n)   # 128"
+          },
+          {
+            "t": "p",
+            "x": "While the condition is true, the body repeats. A while loop must “lead to a stop”: the value of n has to change."
+          },
+          {
+            "t": "tip",
+            "x": "Common mistake: forgetting to change the variable inside while, which creates an infinite loop. Another: thinking range(5) includes 5; it only gives 0…4."
+          }
+        ]
+      },
+      "quiz": {
+        "title": {
+          "kk": "Практика: циклдар",
+          "ru": "Практика: циклы",
+          "en": "Practice: loops"
+        },
+        "questions": [
+          {
+            "type": "choice",
+            "level": "A",
+            "q": {
+              "ru": "Код: for i in range(4): печать. Сколько раз выполнится тело цикла?",
+              "kk": "Код: for i in range(4): басып шығару. Цикл денесі неше рет орындалады?",
+              "en": "Code: for i in range(4): print. How many times does the loop body run?"
+            },
+            "options": [
+              "3",
+              "4",
+              "5",
+              "8"
+            ],
+            "answer": 1,
+            "explain": {
+              "ru": "range(4) даёт 4 значений: от 0 до 3.",
+              "kk": "range(4) 4 мән береді: 0-ден 3-ге дейін.",
+              "en": "range(4) gives 4 values: from 0 to 3."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "A",
+            "q": {
+              "ru": "Код: for i in range(7): печать. Сколько раз выполнится тело цикла?",
+              "kk": "Код: for i in range(7): басып шығару. Цикл денесі неше рет орындалады?",
+              "en": "Code: for i in range(7): print. How many times does the loop body run?"
+            },
+            "options": [
+              "14",
+              "7",
+              "6",
+              "8"
+            ],
+            "answer": 1,
+            "explain": {
+              "ru": "range(7) даёт 7 значений: от 0 до 6.",
+              "kk": "range(7) 7 мән береді: 0-ден 6-ге дейін.",
+              "en": "range(7) gives 7 values: from 0 to 6."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "A",
+            "q": {
+              "ru": "Какие числа даёт range(3)?",
+              "kk": "range(3) қандай сандарды береді?",
+              "en": "Which numbers does range(3) give?"
+            },
+            "options": [
+              "1, 2, 3",
+              "1, 2",
+              "0, 1, 2",
+              "0, 1, 2, 3"
+            ],
+            "answer": 2,
+            "explain": {
+              "ru": "Счёт начинается с 0, а правая граница не входит.",
+              "kk": "Санау 0-ден басталады, оң жақ шекара кірмейді.",
+              "en": "Counting starts at 0 and the right bound is not included."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "A",
+            "q": {
+              "ru": "range(5) включает число 5.",
+              "kk": "range(5) 5 санын қамтиды.",
+              "en": "range(5) includes the number 5."
+            },
+            "answer": false,
+            "explain": {
+              "ru": "Нет: range(5) даёт 0, 1, 2, 3, 4.",
+              "kk": "Жоқ: range(5) 0, 1, 2, 3, 4 береді.",
+              "en": "No: range(5) gives 0, 1, 2, 3, 4."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "A",
+            "q": {
+              "ru": "Какое слово начинает цикл, который повторяется, пока условие истинно?",
+              "kk": "Шарт ақиқат болғанша қайталанатын цикл қай сөзбен басталады?",
+              "en": "Which word starts a loop that repeats while a condition is true?"
+            },
+            "options": [
+              "if",
+              "else",
+              "for",
+              "while"
+            ],
+            "answer": 3,
+            "explain": {
+              "ru": "while значит «пока».",
+              "kk": "while — «болғанша» деген мағына береді.",
+              "en": "while means “as long as”."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "B",
+            "q": {
+              "ru": "Код: s = 0; for i in range(1, 5): s = s + i. Чему равно s?",
+              "kk": "Код: s = 0; for i in range(1, 5): s = s + i. s неге тең?",
+              "en": "Code: s = 0; for i in range(1, 5): s = s + i. What is s?"
+            },
+            "options": [
+              "12",
+              "10",
+              "11",
+              "9"
+            ],
+            "answer": 1,
+            "explain": {
+              "ru": "Складываем числа от 1 до 4: 1+2+3+4 = 10.",
+              "kk": "1-ден 4-ге дейінгі сандарды қосамыз: 1+2+3+4 = 10.",
+              "en": "Add the numbers from 1 to 4: 1+2+3+4 = 10."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "B",
+            "q": {
+              "ru": "Код: s = 0; for i in range(1, 7): s = s + i. Чему равно s?",
+              "kk": "Код: s = 0; for i in range(1, 7): s = s + i. s неге тең?",
+              "en": "Code: s = 0; for i in range(1, 7): s = s + i. What is s?"
+            },
+            "options": [
+              "22",
+              "23",
+              "20",
+              "21"
+            ],
+            "answer": 3,
+            "explain": {
+              "ru": "Складываем числа от 1 до 6: 1+2+3+4+5+6 = 21.",
+              "kk": "1-ден 6-ге дейінгі сандарды қосамыз: 1+2+3+4+5+6 = 21.",
+              "en": "Add the numbers from 1 to 6: 1+2+3+4+5+6 = 21."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "B",
+            "q": {
+              "ru": "Код: for i in range(2, 7): печать. Сколько раз выполнится тело цикла?",
+              "kk": "Код: for i in range(2, 7): басып шығару. Цикл денесі неше рет орындалады?",
+              "en": "Code: for i in range(2, 7): print. How many times does the loop body run?"
+            },
+            "options": [
+              "4",
+              "6",
+              "5",
+              "7"
+            ],
+            "answer": 2,
+            "explain": {
+              "ru": "Значения от 2 до 6: всего 5.",
+              "kk": "2-ден 6-ге дейінгі мәндер: барлығы 5.",
+              "en": "Values from 2 to 6: 5 in total."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "B",
+            "q": {
+              "ru": "Код: for i in range(0, 9): печать. Сколько раз выполнится тело цикла?",
+              "kk": "Код: for i in range(0, 9): басып шығару. Цикл денесі неше рет орындалады?",
+              "en": "Code: for i in range(0, 9): print. How many times does the loop body run?"
+            },
+            "options": [
+              "9",
+              "8",
+              "10"
+            ],
+            "answer": 0,
+            "explain": {
+              "ru": "Значения от 0 до 8: всего 9.",
+              "kk": "0-ден 8-ге дейінгі мәндер: барлығы 9.",
+              "en": "Values from 0 to 8: 9 in total."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "B",
+            "q": {
+              "ru": "Код: x = 1; for i in range(5): x = x * 2. Чему равно x?",
+              "kk": "Код: x = 1; for i in range(5): x = x * 2. x неге тең?",
+              "en": "Code: x = 1; for i in range(5): x = x * 2. What is x?"
+            },
+            "options": [
+              "16",
+              "32",
+              "10",
+              "64"
+            ],
+            "answer": 1,
+            "explain": {
+              "ru": "Пять раз умножаем на 2: 1·2·2·2·2·2 = 32.",
+              "kk": "Бес рет 2-ге көбейтеміз: 1·2·2·2·2·2 = 32.",
+              "en": "Multiply by 2 five times: 1·2·2·2·2·2 = 32."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "C",
+            "q": {
+              "ru": "Код: n = 1; while n < 100: n = n * 2. Чему равно n в конце?",
+              "kk": "Код: n = 1; while n < 100: n = n * 2. Соңында n неге тең?",
+              "en": "Code: n = 1; while n < 100: n = n * 2. What is n at the end?"
+            },
+            "options": [
+              "128",
+              "100",
+              "256",
+              "64"
+            ],
+            "answer": 0,
+            "explain": {
+              "ru": "n по шагам: 1 → 2 → 4 → 8 → 16 → 32 → 64 → 128. Цикл останавливается, когда n ≥ 100.",
+              "kk": "n қадам бойынша: 1 → 2 → 4 → 8 → 16 → 32 → 64 → 128. n ≥ 100 болғанда цикл тоқтайды.",
+              "en": "n step by step: 1 → 2 → 4 → 8 → 16 → 32 → 64 → 128. The loop stops when n ≥ 100."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "C",
+            "q": {
+              "ru": "Код: n = 1; while n < 50: n = n * 2. Чему равно n в конце?",
+              "kk": "Код: n = 1; while n < 50: n = n * 2. Соңында n неге тең?",
+              "en": "Code: n = 1; while n < 50: n = n * 2. What is n at the end?"
+            },
+            "options": [
+              "50",
+              "32",
+              "64",
+              "128"
+            ],
+            "answer": 2,
+            "explain": {
+              "ru": "n по шагам: 1 → 2 → 4 → 8 → 16 → 32 → 64. Цикл останавливается, когда n ≥ 50.",
+              "kk": "n қадам бойынша: 1 → 2 → 4 → 8 → 16 → 32 → 64. n ≥ 50 болғанда цикл тоқтайды.",
+              "en": "n step by step: 1 → 2 → 4 → 8 → 16 → 32 → 64. The loop stops when n ≥ 50."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "C",
+            "q": {
+              "ru": "Код: count = 0; for i in range(1, 9): если i > 3, то count = count + 1. Чему равно count?",
+              "kk": "Код: count = 0; for i in range(1, 9): i > 3 болса, count = count + 1. count неге тең?",
+              "en": "Code: count = 0; for i in range(1, 9): if i > 3 then count = count + 1. What is count?"
+            },
+            "options": [
+              "8",
+              "3",
+              "5",
+              "4"
+            ],
+            "answer": 2,
+            "explain": {
+              "ru": "i = 1…8; условие i > 3 верно для 4, 5, 6, 7, 8: пять раз.",
+              "kk": "i = 1…8; i > 3 шарты 4, 5, 6, 7, 8 үшін орындалады: бес рет.",
+              "en": "i = 1…8; the condition i > 3 is true for 4, 5, 6, 7, 8: five times."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "C",
+            "q": {
+              "ru": "Код: s = 0; i = 1; пока i <= 4: s = s + i, затем i = i + 1. Чему равно s?",
+              "kk": "Код: s = 0; i = 1; i <= 4 болғанша: s = s + i, сосын i = i + 1. s неге тең?",
+              "en": "Code: s = 0; i = 1; while i <= 4: s = s + i, then i = i + 1. What is s?"
+            },
+            "options": [
+              "4",
+              "6",
+              "15",
+              "10"
+            ],
+            "answer": 3,
+            "explain": {
+              "ru": "1 + 2 + 3 + 4 = 10.",
+              "kk": "1 + 2 + 3 + 4 = 10.",
+              "en": "1 + 2 + 3 + 4 = 10."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "C",
+            "q": {
+              "ru": "Цикл while, в котором переменная из условия не меняется, может не завершиться никогда.",
+              "kk": "Шартындағы айнымалысы өзгермейтін while циклі ешқашан аяқталмауы мүмкін.",
+              "en": "A while loop whose condition variable never changes may never finish."
+            },
+            "answer": true,
+            "explain": {
+              "ru": "Условие остаётся истинным всегда — получается бесконечный цикл.",
+              "kk": "Шарт әрқашан ақиқат болып қалады — шексіз цикл шығады.",
+              "en": "The condition stays true forever, which makes an infinite loop."
+            }
+          }
+        ]
+      }
     }
   ],
   "quiz": {
