@@ -522,6 +522,922 @@
           }
         ]
       }
+    },
+    {
+      "id": "silk-road",
+      "minutes": 12,
+      "title": {
+        "kk": "Ұлы Жібек жолы",
+        "ru": "Великий Шёлковый путь",
+        "en": "The Great Silk Road"
+      },
+      "content": {
+        "kk": [
+          {
+            "t": "p",
+            "x": "Ұлы Жібек жолы — бір жол емес, Шығыс Азияны Жерорта теңізімен жалғаған сауда жолдарының желісі."
+          },
+          {
+            "t": "img",
+            "src": "assets/img/silk-road.svg",
+            "alt": {
+              "kk": "Жібек жолының сызбасы: Шығыс Азиядан Жерорта теңізіне дейін, Қазақстандағы қалалармен",
+              "ru": "Схема Шёлкового пути: от Восточной Азии до Средиземноморья, с городами на территории Казахстана",
+              "en": "Sketch of the Silk Road from East Asia to the Mediterranean, with cities in Kazakhstan"
+            }
+          },
+          {
+            "t": "h",
+            "x": "Неге «жібек»"
+          },
+          {
+            "t": "p",
+            "x": "Бұл атау XIX ғасырда пайда болды: оны неміс географы Фердинанд фон Рихтгофен енгізді. Жібек Қытайда өндірілді және өте құнды тауар болды, бірақ жолмен басқа да тауарлар жүрді."
+          },
+          {
+            "t": "h",
+            "x": "Не тасымалданды"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Шығыстан: жібек, фарфор, шай, қағаз",
+              "Батыстан: шыны, асыл тастар, жылқылар",
+              "Тағы: дәмдеуіштер, маталар, зергерлік бұйымдар"
+            ]
+          },
+          {
+            "t": "h",
+            "x": "Қалай сауда жасалды"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Керуендер айлап жүрді, бір саудагер бүкіл жолды сирек жүріп өтті",
+              "Тауарлар саудагерден саудагерге берілді",
+              "Түйені «шөл кемесі» дейді: ол төзімді және ауыр жүк тасымалдай алады",
+              "Жол бойында қалалар мен керуен-сарайлар болды, жолаушылар сонда демалды"
+            ]
+          },
+          {
+            "t": "h",
+            "x": "Жібек жолындағы Қазақстан"
+          },
+          {
+            "t": "p",
+            "x": "Қазіргі Қазақстан аумағынан Жібек жолының тармақтары өтті. Оларда Отырар, Тараз, Түркістан қалалары орналасты."
+          },
+          {
+            "t": "h",
+            "x": "Тауар ғана емес"
+          },
+          {
+            "t": "p",
+            "x": "Саудагерлермен бірге білім, технологиялар мен идеялар да жүрді, мысалы қағаз жасау, және мәдениеттер бір-бірімен танысты."
+          },
+          {
+            "t": "tip",
+            "x": "Есте сақтаңыз: Жібек жолы — бір жол емес. Жол бағыттары әр ғасырда өзгеріп отырды."
+          }
+        ],
+        "ru": [
+          {
+            "t": "p",
+            "x": "Великий Шёлковый путь — это не одна дорога, а сеть торговых путей, которая соединяла Восточную Азию со Средиземноморьем."
+          },
+          {
+            "t": "img",
+            "src": "assets/img/silk-road.svg",
+            "alt": {
+              "kk": "Жібек жолының сызбасы: Шығыс Азиядан Жерорта теңізіне дейін, Қазақстандағы қалалармен",
+              "ru": "Схема Шёлкового пути: от Восточной Азии до Средиземноморья, с городами на территории Казахстана",
+              "en": "Sketch of the Silk Road from East Asia to the Mediterranean, with cities in Kazakhstan"
+            }
+          },
+          {
+            "t": "h",
+            "x": "Почему «шёлковый»"
+          },
+          {
+            "t": "p",
+            "x": "Название появилось в XIX веке: его ввёл немецкий географ Фердинанд фон Рихтгофен. Шёлк делали в Китае, и он был очень ценным товаром, но по путям везли и другие товары."
+          },
+          {
+            "t": "h",
+            "x": "Что везли"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "С Востока: шёлк, фарфор, чай, бумага",
+              "С Запада: стекло, драгоценные камни, лошади",
+              "Ещё: специи, ткани, ювелирные изделия"
+            ]
+          },
+          {
+            "t": "h",
+            "x": "Как торговали"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Караваны шли месяцами, редко один купец проходил весь путь",
+              "Товары передавали от торговца к торговцу",
+              "Верблюдов называют «кораблями пустыни»: они выносливы и могут нести тяжёлый груз",
+              "Вдоль дорог были города и караван-сараи, где отдыхали путники"
+            ]
+          },
+          {
+            "t": "h",
+            "x": "Казахстан на Шёлковом пути"
+          },
+          {
+            "t": "p",
+            "x": "По территории современного Казахстана проходили трассы Шёлкового пути. На них стояли города Отрар, Тараз, Туркестан."
+          },
+          {
+            "t": "h",
+            "x": "Не только товары"
+          },
+          {
+            "t": "p",
+            "x": "Вместе с купцами путешествовали знания, технологии и идеи, например изготовление бумаги, и культуры знакомились друг с другом."
+          },
+          {
+            "t": "tip",
+            "x": "Помните: Шёлковый путь — это не одна дорога. Маршруты менялись в разные века."
+          }
+        ],
+        "en": [
+          {
+            "t": "p",
+            "x": "The Great Silk Road was not a single road but a network of trade routes that connected East Asia with the Mediterranean."
+          },
+          {
+            "t": "img",
+            "src": "assets/img/silk-road.svg",
+            "alt": {
+              "kk": "Жібек жолының сызбасы: Шығыс Азиядан Жерорта теңізіне дейін, Қазақстандағы қалалармен",
+              "ru": "Схема Шёлкового пути: от Восточной Азии до Средиземноморья, с городами на территории Казахстана",
+              "en": "Sketch of the Silk Road from East Asia to the Mediterranean, with cities in Kazakhstan"
+            }
+          },
+          {
+            "t": "h",
+            "x": "Why “silk”"
+          },
+          {
+            "t": "p",
+            "x": "The name appeared in the 19th century, introduced by the German geographer Ferdinand von Richthofen. Silk was made in China and was a very valuable good, but other goods travelled the routes too."
+          },
+          {
+            "t": "h",
+            "x": "What was carried"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "From the East: silk, porcelain, tea, paper",
+              "From the West: glass, precious stones, horses",
+              "Also: spices, fabrics, jewellery"
+            ]
+          },
+          {
+            "t": "h",
+            "x": "How trade worked"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Caravans travelled for months, and a single merchant rarely made the whole journey",
+              "Goods were passed from trader to trader",
+              "Camels are called “ships of the desert”: they are hardy and can carry heavy loads",
+              "Along the roads there were towns and caravanserais where travellers rested"
+            ]
+          },
+          {
+            "t": "h",
+            "x": "Kazakhstan on the Silk Road"
+          },
+          {
+            "t": "p",
+            "x": "Routes of the Silk Road crossed the territory of modern Kazakhstan. Cities such as Otrar, Taraz and Turkestan stood on them."
+          },
+          {
+            "t": "h",
+            "x": "More than goods"
+          },
+          {
+            "t": "p",
+            "x": "Along with merchants travelled knowledge, technologies and ideas, such as papermaking, and cultures got to know each other."
+          },
+          {
+            "t": "tip",
+            "x": "Remember: the Silk Road was not one road. The routes changed over the centuries."
+          }
+        ]
+      },
+      "quiz": {
+        "title": {
+          "kk": "Практика: Жібек жолы",
+          "ru": "Практика: Шёлковый путь",
+          "en": "Practice: the Silk Road"
+        },
+        "questions": [
+          {
+            "type": "tf",
+            "level": "A",
+            "q": {
+              "ru": "Дорога получила название из-за шёлка.",
+              "kk": "Жолдың атауы жібекке байланысты шыққан.",
+              "en": "The road got its name because of silk."
+            },
+            "answer": true,
+            "explain": {
+              "ru": "Шёлк — самый известный товар этого пути.",
+              "kk": "Жібек — бұл жолдың ең танымал тауары.",
+              "en": "Silk was the best-known good on this route."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "A",
+            "q": {
+              "ru": "Шёлковый путь — это одна прямая дорога.",
+              "kk": "Жібек жолы — бір түзу жол.",
+              "en": "The Silk Road is one straight road."
+            },
+            "answer": false,
+            "explain": {
+              "ru": "Это сеть путей.",
+              "kk": "Бұл жолдар желісі.",
+              "en": "It is a network of routes."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "A",
+            "q": {
+              "ru": "В караванах часто использовали верблюдов.",
+              "kk": "Керуендерде көбіне түйелерді пайдаланды.",
+              "en": "Caravans often used camels."
+            },
+            "answer": true,
+            "explain": {
+              "ru": "Верблюды выносливы и несут тяжёлый груз.",
+              "kk": "Түйелер төзімді әрі ауыр жүк тасымалдайды.",
+              "en": "Camels are hardy and carry heavy loads."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "A",
+            "q": {
+              "ru": "Вместе с товарами по Шёлковому пути распространялись знания и идеи.",
+              "kk": "Тауармен бірге Жібек жолымен білім мен идеялар да таралды.",
+              "en": "Along with goods, knowledge and ideas travelled the Silk Road."
+            },
+            "answer": true,
+            "explain": {
+              "ru": "Культуры знакомились друг с другом.",
+              "kk": "Мәдениеттер бір-бірімен танысты.",
+              "en": "Cultures got to know each other."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "A",
+            "q": {
+              "ru": "Города Отрар, Тараз и Туркестан находились на путях Шёлкового пути.",
+              "kk": "Отырар, Тараз және Түркістан қалалары Жібек жолының бойында болды.",
+              "en": "The cities of Otrar, Taraz and Turkestan lay along the Silk Road."
+            },
+            "answer": true,
+            "explain": {
+              "ru": "Через территорию Казахстана проходили его трассы.",
+              "kk": "Оның тармақтары Қазақстан аумағынан өтті.",
+              "en": "Its routes crossed the territory of Kazakhstan."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "B",
+            "q": {
+              "ru": "Название «Шёлковый путь» придумал Марко Поло.",
+              "kk": "«Жібек жолы» атауын Марко Поло ойлап тапты.",
+              "en": "The name “Silk Road” was invented by Marco Polo."
+            },
+            "answer": false,
+            "explain": {
+              "ru": "Название ввёл немецкий географ Рихтгофен в XIX веке.",
+              "kk": "Атауды XIX ғасырда неміс географы Рихтгофен енгізді.",
+              "en": "The name was introduced by the German geographer Richthofen in the 19th century."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "B",
+            "q": {
+              "ru": "Рихтгофен ввёл название «Шёлковый путь» в 1877 году. В каком это веке?",
+              "kk": "Рихтгофен «Жібек жолы» атауын 1877 жылы енгізді. Бұл қай ғасыр?",
+              "en": "Richthofen introduced the name “Silk Road” in 1877. Which century is that?"
+            },
+            "options": [
+              "XIX",
+              "XVIII",
+              "XX",
+              "XVII"
+            ],
+            "answer": 0,
+            "explain": {
+              "ru": "(1877 − 1) ÷ 100 = 18, плюс 1: XIX.",
+              "kk": "(1877 − 1) ÷ 100 = 18, плюс 1: XIX.",
+              "en": "(1877 − 1) ÷ 100 = 18, plus 1: XIX."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "B",
+            "q": {
+              "ru": "Картофель в древности возили по Шёлковому пути.",
+              "kk": "Ежелгі заманда картопты Жібек жолымен тасыды.",
+              "en": "In ancient times potatoes were carried along the Silk Road."
+            },
+            "answer": false,
+            "explain": {
+              "ru": "Картофель родом из Америки и в Старом Свете тогда был неизвестен.",
+              "kk": "Картоп Америкадан шыққан, ол кезде Ескі әлемде белгісіз болған.",
+              "en": "Potatoes come from the Americas and were unknown in the Old World then."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "B",
+            "q": {
+              "ru": "Верблюда называют «кораблём пустыни».",
+              "kk": "Түйені «шөл кемесі» дейді.",
+              "en": "The camel is called the “ship of the desert”."
+            },
+            "answer": true,
+            "explain": {
+              "ru": "Он долго идёт без воды.",
+              "kk": "Ол суынсыз ұзақ жүре алады.",
+              "en": "It can travel long without water."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "B",
+            "q": {
+              "ru": "Китайский посол Чжан Цянь отправился на запад во II веке до н.э.",
+              "kk": "Қытай елшісі Чжан Цянь батысқа б.з.б. II ғасырда аттанды.",
+              "en": "The Chinese envoy Zhang Qian set out west in the 2nd century BC."
+            },
+            "answer": true,
+            "explain": {
+              "ru": "Это связывают с началом связей Китая с Западом.",
+              "kk": "Бұл Қытайдың Батыспен байланысының басталуымен байланыстырылады.",
+              "en": "This is linked to the start of China's contacts with the West."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "C",
+            "q": {
+              "ru": "Развитие морских торговых путей стало одной из причин упадка сухопутного Шёлкового пути.",
+              "kk": "Теңіз сауда жолдарының дамуы құрлықтағы Жібек жолының құлдырауының себептерінің бірі болды.",
+              "en": "The growth of sea trade routes was one reason the land Silk Road declined."
+            },
+            "answer": true,
+            "explain": {
+              "ru": "Морская торговля стала важнее.",
+              "kk": "Теңіз саудасы маңыздырақ болды.",
+              "en": "Sea trade became more important."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "C",
+            "q": {
+              "ru": "Караван проходит 30 км в день. Сколько дней идти 1500 км?",
+              "kk": "Керуен күніне 30 км жүреді. 1500 км жолға неше күн кетеді?",
+              "en": "A caravan covers 30 km a day. How many days does it take to travel 1500 km?"
+            },
+            "options": [
+              "55",
+              "50",
+              "45",
+              "100"
+            ],
+            "answer": 1,
+            "explain": {
+              "ru": "1500 ÷ 30 = 50.",
+              "kk": "1500 ÷ 30 = 50.",
+              "en": "1500 ÷ 30 = 50."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "C",
+            "q": {
+              "ru": "Караван проходит 40 км в день. Сколько дней идти 2400 км?",
+              "kk": "Керуен күніне 40 км жүреді. 2400 км жолға неше күн кетеді?",
+              "en": "A caravan covers 40 km a day. How many days does it take to travel 2400 km?"
+            },
+            "options": [
+              "60",
+              "120",
+              "55",
+              "65"
+            ],
+            "answer": 0,
+            "explain": {
+              "ru": "2400 ÷ 40 = 60.",
+              "kk": "2400 ÷ 40 = 60.",
+              "en": "2400 ÷ 40 = 60."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "C",
+            "q": {
+              "ru": "Вместе с товарами распространялись технологии, например изготовление бумаги.",
+              "kk": "Тауармен бірге технологиялар, мысалы қағаз жасау, таралды.",
+              "en": "Along with goods, technologies such as papermaking spread."
+            },
+            "answer": true,
+            "explain": {
+              "ru": "Бумага изобретена в Китае и распространилась на запад.",
+              "kk": "Қағаз Қытайда ойлап табылып, батысқа таралды.",
+              "en": "Paper was invented in China and spread westward."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "C",
+            "q": {
+              "ru": "Шёлковый путь соединял только Китай и Казахстан.",
+              "kk": "Жібек жолы тек Қытай мен Қазақстанды жалғады.",
+              "en": "The Silk Road connected only China and Kazakhstan."
+            },
+            "answer": false,
+            "explain": {
+              "ru": "Он соединял Восточную Азию со Средиземноморьем.",
+              "kk": "Ол Шығыс Азияны Жерорта теңізімен жалғады.",
+              "en": "It connected East Asia with the Mediterranean."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "writing",
+      "minutes": 12,
+      "title": {
+        "kk": "Жазудың пайда болуы",
+        "ru": "Появление письменности",
+        "en": "The invention of writing"
+      },
+      "content": {
+        "kk": [
+          {
+            "t": "p",
+            "x": "Жазу — сөйлеуді жазып алуға арналған таңбалар жүйесі. Сөйлеу жазудан ертерек пайда болды: адамдар сөздерді жазуды үйренбей тұрып-ақ сөйлеген."
+          },
+          {
+            "t": "img",
+            "src": "assets/img/writing-timeline.svg",
+            "alt": {
+              "kk": "Жазу тарихының уақыт сызығы: сына жазу, әліпби, Орхон жазбалары, кітап басу",
+              "ru": "Линия времени письма: клинопись, алфавит, Орхонские надписи, книгопечатание",
+              "en": "Timeline of writing: cuneiform, alphabet, Orkhon inscriptions, printing"
+            }
+          },
+          {
+            "t": "h",
+            "x": "Алғашқы жазу жүйелері"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Сына жазу — Месопотамиядағы шумерлер, б.з.б. шамамен 3200 жыл, балшық тақтайшаларда",
+              "Ежелгі Мысыр иероглифтері — суретті таңбалар, көбіне папирус бетінде",
+              "Қытай иероглифтері — қолданыстағы ең көне жазу түрлерінің бірі"
+            ]
+          },
+          {
+            "t": "h",
+            "x": "Әліпби"
+          },
+          {
+            "t": "p",
+            "x": "Әліпби дыбыстарды әріптермен жазады. Әріптер иероглифтерден әлдеқайда аз, сондықтан оқуды үйрену жеңіл. Алғашқы әліпбилердің бірін финикиялықтар б.з.б. шамамен 1000 жылы жасады; одан гректің және басқа да көптеген әліпбилер шықты. Кирилл жазуы грек әліпбиіне негізделген."
+          },
+          {
+            "t": "h",
+            "x": "Түркі халықтарының жазуы"
+          },
+          {
+            "t": "p",
+            "x": "Көне түркі руникалық жазуы VIII ғасырдағы Орхон жазбаларынан (732–735 жылдар) белгілі, олар Моңғолияда табылған."
+          },
+          {
+            "t": "h",
+            "x": "Материалдар және баспа"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Балшық тақтайшалар, папирус, пергамент, қағаз",
+              "1450 жыл шамасында Иоганн Гутенберг Еуропада кітапты жылжымалы әріптермен басып шығара бастады: кітаптар арзандап, қолжетімді болды"
+            ]
+          },
+          {
+            "t": "tip",
+            "x": "Жазу білімді сақтап, ұрпаққа жеткізуге мүмкіндік берді, сондықтан тарихшылар жазба деректерді жоғары бағалайды."
+          }
+        ],
+        "ru": [
+          {
+            "t": "p",
+            "x": "Письменность — система знаков, с помощью которой записывают речь. Речь старше письма: люди говорили задолго до того, как научились записывать слова."
+          },
+          {
+            "t": "img",
+            "src": "assets/img/writing-timeline.svg",
+            "alt": {
+              "kk": "Жазу тарихының уақыт сызығы: сына жазу, әліпби, Орхон жазбалары, кітап басу",
+              "ru": "Линия времени письма: клинопись, алфавит, Орхонские надписи, книгопечатание",
+              "en": "Timeline of writing: cuneiform, alphabet, Orkhon inscriptions, printing"
+            }
+          },
+          {
+            "t": "h",
+            "x": "Первые системы письма"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Клинопись — шумеры в Месопотамии, около 3200 г. до н.э., на глиняных табличках",
+              "Иероглифы Древнего Египта — рисуночные знаки, часто на папирусе",
+              "Китайские иероглифы — один из старейших действующих видов письма"
+            ]
+          },
+          {
+            "t": "h",
+            "x": "Алфавит"
+          },
+          {
+            "t": "p",
+            "x": "Алфавит записывает звуки буквами. Букв намного меньше, чем иероглифов, поэтому научиться читать проще. Один из ранних алфавитов создали финикийцы около 1000 г. до н.э.; от него произошли многие другие, например греческий. Кириллица основана на греческом алфавите."
+          },
+          {
+            "t": "h",
+            "x": "Письменность тюркских народов"
+          },
+          {
+            "t": "p",
+            "x": "Древнетюркская руническая письменность известна по Орхонским надписям VIII века (732–735 гг.), найденным в Монголии."
+          },
+          {
+            "t": "h",
+            "x": "Материалы и печать"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Глиняные таблички, папирус, пергамент, бумага",
+              "Около 1450 года Иоганн Гутенберг начал печатать книги подвижными литерами в Европе: книги стали дешевле и доступнее"
+            ]
+          },
+          {
+            "t": "tip",
+            "x": "Письменность позволила сохранять знания и передавать их потомкам, поэтому историки так ценят письменные источники."
+          }
+        ],
+        "en": [
+          {
+            "t": "p",
+            "x": "Writing is a system of signs used to record speech. Speech is older than writing: people spoke long before they learned to write words."
+          },
+          {
+            "t": "img",
+            "src": "assets/img/writing-timeline.svg",
+            "alt": {
+              "kk": "Жазу тарихының уақыт сызығы: сына жазу, әліпби, Орхон жазбалары, кітап басу",
+              "ru": "Линия времени письма: клинопись, алфавит, Орхонские надписи, книгопечатание",
+              "en": "Timeline of writing: cuneiform, alphabet, Orkhon inscriptions, printing"
+            }
+          },
+          {
+            "t": "h",
+            "x": "The first writing systems"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Cuneiform: the Sumerians in Mesopotamia, around 3200 BC, on clay tablets",
+              "Egyptian hieroglyphs: picture signs, often on papyrus",
+              "Chinese characters: one of the oldest writing systems still in use"
+            ]
+          },
+          {
+            "t": "h",
+            "x": "The alphabet"
+          },
+          {
+            "t": "p",
+            "x": "An alphabet writes sounds with letters. There are far fewer letters than characters, so reading is easier to learn. The Phoenicians created one of the early alphabets around 1000 BC; many others descend from it, for example Greek. The Cyrillic alphabet is based on the Greek alphabet."
+          },
+          {
+            "t": "h",
+            "x": "Writing of the Turkic peoples"
+          },
+          {
+            "t": "p",
+            "x": "The Old Turkic runic script is known from the Orkhon inscriptions of the 8th century (732–735), found in Mongolia."
+          },
+          {
+            "t": "h",
+            "x": "Materials and printing"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Clay tablets, papyrus, parchment, paper",
+              "Around 1450 Johannes Gutenberg began printing books with movable type in Europe: books became cheaper and more available"
+            ]
+          },
+          {
+            "t": "tip",
+            "x": "Writing made it possible to keep knowledge and pass it on, which is why historians value written sources."
+          }
+        ]
+      },
+      "quiz": {
+        "title": {
+          "kk": "Практика: жазу",
+          "ru": "Практика: письменность",
+          "en": "Practice: writing"
+        },
+        "questions": [
+          {
+            "type": "tf",
+            "level": "A",
+            "q": {
+              "ru": "Речь появилась раньше письма.",
+              "kk": "Сөйлеу жазудан бұрын пайда болды.",
+              "en": "Speech appeared before writing."
+            },
+            "answer": true,
+            "explain": {
+              "ru": "Люди говорили, прежде чем научились записывать слова.",
+              "kk": "Адамдар сөздерді жазуды үйренбей тұрып сөйлеген.",
+              "en": "People spoke before they learned to write words."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "A",
+            "q": {
+              "ru": "Шумеры писали клинописью на глиняных табличках.",
+              "kk": "Шумерлер сына жазуымен балшық тақтайшаларға жазды.",
+              "en": "The Sumerians wrote in cuneiform on clay tablets."
+            },
+            "answer": true,
+            "explain": {
+              "ru": "Это одна из самых ранних систем письма.",
+              "kk": "Бұл ең ерте жазу жүйелерінің бірі.",
+              "en": "It is one of the earliest writing systems."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "A",
+            "q": {
+              "ru": "Алфавит записывает звуки буквами.",
+              "kk": "Әліпби дыбыстарды әріптермен жазады.",
+              "en": "An alphabet writes sounds with letters."
+            },
+            "answer": true,
+            "explain": {
+              "ru": "Поэтому букв намного меньше, чем иероглифов.",
+              "kk": "Сондықтан әріптер иероглифтерден әлдеқайда аз.",
+              "en": "That is why there are far fewer letters than characters."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "A",
+            "q": {
+              "ru": "Бумага — самый древний материал для письма.",
+              "kk": "Қағаз — жазудың ең көне материалы.",
+              "en": "Paper is the oldest writing material."
+            },
+            "answer": false,
+            "explain": {
+              "ru": "До неё писали на глине, папирусе и пергаменте.",
+              "kk": "Оған дейін балшыққа, папирусқа және пергаментке жазған.",
+              "en": "Before it people wrote on clay, papyrus and parchment."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "A",
+            "q": {
+              "ru": "Иероглифы использовали в Древнем Египте.",
+              "kk": "Ежелгі Мысырда иероглифтерді қолданған.",
+              "en": "Hieroglyphs were used in ancient Egypt."
+            },
+            "answer": true,
+            "explain": {
+              "ru": "Египетские иероглифы — рисуночные знаки.",
+              "kk": "Мысыр иероглифтері — суретті таңбалар.",
+              "en": "Egyptian hieroglyphs are picture signs."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "B",
+            "q": {
+              "ru": "Клинопись появилась в Месопотамии.",
+              "kk": "Сына жазу Месопотамияда пайда болды.",
+              "en": "Cuneiform appeared in Mesopotamia."
+            },
+            "answer": true,
+            "explain": {
+              "ru": "Её создали шумеры.",
+              "kk": "Оны шумерлер жасады.",
+              "en": "It was created by the Sumerians."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "B",
+            "q": {
+              "ru": "Клинопись появилась около 3200 г. до н.э., а один из ранних алфавитов — около 1000 г. до н.э. Сколько лет между ними?",
+              "kk": "Сына жазу б.з.б. шамамен 3200 жылы, ал ерте әліпбилердің бірі б.з.б. шамамен 1000 жылы пайда болды. Араларында неше жыл бар?",
+              "en": "Cuneiform appeared around 3200 BC and one of the early alphabets around 1000 BC. How many years are between them?"
+            },
+            "options": [
+              "2000",
+              "4200",
+              "2200",
+              "3200"
+            ],
+            "answer": 2,
+            "explain": {
+              "ru": "3200 − 1000 = 2200.",
+              "kk": "3200 − 1000 = 2200.",
+              "en": "3200 − 1000 = 2200."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "B",
+            "q": {
+              "ru": "Орхонские надписи созданы в 732 году. В каком это веке?",
+              "kk": "Орхон жазбалары 732 жылы жасалды. Бұл қай ғасыр?",
+              "en": "The Orkhon inscriptions were made in 732. Which century is that?"
+            },
+            "options": [
+              "VII",
+              "VI",
+              "VIII",
+              "IX"
+            ],
+            "answer": 2,
+            "explain": {
+              "ru": "(732 − 1) ÷ 100 = 7, плюс 1: VIII.",
+              "kk": "(732 − 1) ÷ 100 = 7, плюс 1: VIII.",
+              "en": "(732 − 1) ÷ 100 = 7, plus 1: VIII."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "B",
+            "q": {
+              "ru": "Орхонские надписи сделаны в VIII веке до н.э.",
+              "kk": "Орхон жазбалары б.з.б. VIII ғасырда жасалды.",
+              "en": "The Orkhon inscriptions were made in the 8th century BC."
+            },
+            "answer": false,
+            "explain": {
+              "ru": "Они относятся к VIII веку н.э. (732–735 гг.).",
+              "kk": "Олар б.з. VIII ғасырына (732–735 жж.) жатады.",
+              "en": "They date to the 8th century AD (732–735)."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "B",
+            "q": {
+              "ru": "Около 1450 года Гутенберг начал печатать книги подвижными литерами в Европе.",
+              "kk": "1450 жыл шамасында Гутенберг Еуропада кітапты жылжымалы әріптермен басып шығара бастады.",
+              "en": "Around 1450 Gutenberg began printing books with movable type in Europe."
+            },
+            "answer": true,
+            "explain": {
+              "ru": "Книги стали дешевле и доступнее.",
+              "kk": "Кітаптар арзандап, қолжетімді болды.",
+              "en": "Books became cheaper and more available."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "C",
+            "q": {
+              "ru": "Сколько лет прошло между 1450 и 1950 годами?",
+              "kk": "1450 және 1950 жылдардың арасында неше жыл өтті?",
+              "en": "How many years passed between 1450 and 1950?"
+            },
+            "options": [
+              "400",
+              "450",
+              "550",
+              "500"
+            ],
+            "answer": 3,
+            "explain": {
+              "ru": "1950 − 1450 = 500.",
+              "kk": "1950 − 1450 = 500.",
+              "en": "1950 − 1450 = 500."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "C",
+            "q": {
+              "ru": "Около 1450 года началось книгопечатание Гутенберга. В каком это веке?",
+              "kk": "1450 жыл шамасында Гутенберг баспасы басталды. Бұл қай ғасыр?",
+              "en": "Gutenberg's printing began around 1450. Which century is that?"
+            },
+            "options": [
+              "XIV",
+              "XV",
+              "XVI",
+              "XIII"
+            ],
+            "answer": 1,
+            "explain": {
+              "ru": "(1450 − 1) ÷ 100 = 14, плюс 1: XV.",
+              "kk": "(1450 − 1) ÷ 100 = 14, плюс 1: XV.",
+              "en": "(1450 − 1) ÷ 100 = 14, плюс 1: XV."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "C",
+            "q": {
+              "ru": "Клинопись появилась около 3200 года до н.э. В каком веке до н.э. это?",
+              "kk": "Сына жазу б.з.б. шамамен 3200 жылы пайда болды. Бұл б.з.б. қай ғасыр?",
+              "en": "Cuneiform appeared around 3200 BC. Which century BC is that?"
+            },
+            "options": [
+              "XXXI",
+              "XXX",
+              "XXXIII",
+              "XXXII"
+            ],
+            "answer": 3,
+            "explain": {
+              "ru": "(3200 − 1) ÷ 100 = 31, плюс 1: XXXII век до н.э.",
+              "kk": "(3200 − 1) ÷ 100 = 31, плюс 1: б.з.б. XXXII ғасыр.",
+              "en": "(3200 − 1) ÷ 100 = 31, plus 1: the 32nd century BC."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "C",
+            "q": {
+              "ru": "Кириллица основана на греческом алфавите.",
+              "kk": "Кирилл жазуы грек әліпбиіне негізделген.",
+              "en": "The Cyrillic alphabet is based on the Greek alphabet."
+            },
+            "answer": true,
+            "explain": {
+              "ru": "Греческий алфавит произошёл от более раннего финикийского.",
+              "kk": "Грек әліпбиі ертерек финикия әліпбиінен шыққан.",
+              "en": "The Greek alphabet came from the earlier Phoenician one."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "C",
+            "q": {
+              "ru": "Алфавиту нужно меньше знаков, чем иероглифической системе.",
+              "kk": "Әліпбиге иероглифтік жүйеге қарағанда таңба аз керек.",
+              "en": "An alphabet needs fewer signs than a character-based system."
+            },
+            "answer": true,
+            "explain": {
+              "ru": "Достаточно выучить несколько десятков букв.",
+              "kk": "Бірнеше ондаған әріпті үйрену жеткілікті.",
+              "en": "Learning a few dozen letters is enough."
+            }
+          }
+        ]
+      }
     }
   ]
 }
