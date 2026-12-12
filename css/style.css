@@ -117,3 +117,7 @@ input[type="search"], select, .field { font: inherit; font-size: var(--fs-sm); c
 .fig { margin: var(--s-5) 0; max-width: 520px; }
 .fig img { display: block; width: 100%; height: auto; border-radius: var(--radius-sm); border: 1px solid var(--border); background: #fff; }
 .fig figcaption { color: var(--muted); font-size: var(--fs-sm); margin-top: var(--s-2); }
+
+/* Code samples inside lessons */
+.code { background: #0B0A24; color: #F7F5EF; border: 1px solid var(--border); border-radius: var(--radius-sm); padding: var(--s-4); overflow-x: auto; max-width: 70ch; font-size: 0.95rem; line-height: 1.5; }
+.code code { font-family: ui-monospace, Consolas, monospace; }

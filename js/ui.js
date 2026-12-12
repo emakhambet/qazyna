@@ -9,6 +9,7 @@ export function blocks(list = []) {
   return list.map((b) => {
     if (b.t === 'h') return `<h2>${esc(b.x)}</h2>`;
     if (b.t === 'img') return `<figure class="fig"><img src="${esc(b.src)}" alt="${esc(tr(b.alt))}" loading="lazy"><figcaption>${esc(tr(b.alt))}</figcaption></figure>`;
+    if (b.t === 'code') return `<pre class="code"><code>${esc(b.x)}</code></pre>`;
     if (b.t === 'ul') return `<ul>${b.x.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>`;
     if (b.t === 'tip') return `<aside class="tip"><span aria-hidden="true">💡</span> ${esc(b.x)}</aside>`;
     return `<p>${esc(b.x)}</p>`;

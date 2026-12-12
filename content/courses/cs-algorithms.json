@@ -133,6 +133,1114 @@
           }
         ]
       }
+    },
+    {
+      "id": "variables",
+      "minutes": 12,
+      "title": {
+        "kk": "Айнымалылар",
+        "ru": "Переменные",
+        "en": "Variables"
+      },
+      "content": {
+        "kk": [
+          {
+            "t": "p",
+            "x": "Айнымалы — мәнді сақтайтын аталған жад ұяшығы. Жапсырмасы бар қорапты елестетіңіз: жапсырмада аты (x), ішінде мәні (5)."
+          },
+          {
+            "t": "img",
+            "src": "assets/img/variable-box.svg",
+            "alt": {
+              "kk": "x қорабында 5 тұр; x = x + 3 болғаннан кейін 8 болады",
+              "ru": "В коробке x лежит 5; после x = x + 3 там 8",
+              "en": "Box x holds 5; after x = x + 3 it holds 8"
+            }
+          },
+          {
+            "t": "h",
+            "x": "Меншіктеу"
+          },
+          {
+            "t": "p",
+            "x": "Бағдарламалауда = белгісі «тең» дегенді білдірмейді. Ол «мәнді айнымалыға салу» дегенді білдіреді: x = 5 саны 5-ті x-ке салады."
+          },
+          {
+            "t": "code",
+            "x": "x = 5\nx = x + 3\nprint(x)   # 8"
+          },
+          {
+            "t": "h",
+            "x": "x = x + 3 қалай оқылады"
+          },
+          {
+            "t": "p",
+            "x": "Алдымен оң жағы есептеледі (5 + 3 = 8), сосын нәтиже x-ке қайта салынады. Ескі мән жойылады."
+          },
+          {
+            "t": "h",
+            "x": "Мән түрлері"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Сан: 5, 3.14",
+              "Жол (мәтін): \"сәлем\"",
+              "Логикалық мән: True немесе False"
+            ]
+          },
+          {
+            "t": "h",
+            "x": "Мәндерді алмастыру"
+          },
+          {
+            "t": "p",
+            "x": "a мен b-ны алмастыру үшін үшінші айнымалы керек:"
+          },
+          {
+            "t": "code",
+            "x": "tmp = a\na = b\nb = tmp"
+          },
+          {
+            "t": "tip",
+            "x": "Жиі қате: x = x + 3 дұрыс емес теңдік деп ойлау. Бұл теңдік емес, нұсқау: «x-ті 3-ке арттыр»."
+          }
+        ],
+        "ru": [
+          {
+            "t": "p",
+            "x": "Переменная — это именованная ячейка памяти, в которой хранится значение. Представьте коробку с наклейкой: на наклейке имя (x), внутри значение (5)."
+          },
+          {
+            "t": "img",
+            "src": "assets/img/variable-box.svg",
+            "alt": {
+              "kk": "x қорабында 5 тұр; x = x + 3 болғаннан кейін 8 болады",
+              "ru": "В коробке x лежит 5; после x = x + 3 там 8",
+              "en": "Box x holds 5; after x = x + 3 it holds 8"
+            }
+          },
+          {
+            "t": "h",
+            "x": "Присваивание"
+          },
+          {
+            "t": "p",
+            "x": "Знак = в программировании не означает «равно». Он означает «положить значение в переменную»: x = 5 кладёт число 5 в x."
+          },
+          {
+            "t": "code",
+            "x": "x = 5\nx = x + 3\nprint(x)   # 8"
+          },
+          {
+            "t": "h",
+            "x": "Как читать x = x + 3"
+          },
+          {
+            "t": "p",
+            "x": "Сначала вычисляется правая часть (5 + 3 = 8), затем результат кладётся обратно в x. Старое значение пропадает."
+          },
+          {
+            "t": "h",
+            "x": "Типы значений"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Число: 5, 3.14",
+              "Строка (текст): \"привет\"",
+              "Логическое значение: True или False"
+            ]
+          },
+          {
+            "t": "h",
+            "x": "Обмен значений"
+          },
+          {
+            "t": "p",
+            "x": "Чтобы поменять местами a и b, нужна третья переменная:"
+          },
+          {
+            "t": "code",
+            "x": "tmp = a\na = b\nb = tmp"
+          },
+          {
+            "t": "tip",
+            "x": "Частая ошибка: думать, что x = x + 3 — неверное равенство. Это не равенство, а инструкция: «увеличь x на 3»."
+          }
+        ],
+        "en": [
+          {
+            "t": "p",
+            "x": "A variable is a named memory cell that stores a value. Picture a box with a sticker: the sticker holds the name (x) and the box holds the value (5)."
+          },
+          {
+            "t": "img",
+            "src": "assets/img/variable-box.svg",
+            "alt": {
+              "kk": "x қорабында 5 тұр; x = x + 3 болғаннан кейін 8 болады",
+              "ru": "В коробке x лежит 5; после x = x + 3 там 8",
+              "en": "Box x holds 5; after x = x + 3 it holds 8"
+            }
+          },
+          {
+            "t": "h",
+            "x": "Assignment"
+          },
+          {
+            "t": "p",
+            "x": "In programming the = sign does not mean “equals”. It means “put the value into the variable”: x = 5 puts the number 5 into x."
+          },
+          {
+            "t": "code",
+            "x": "x = 5\nx = x + 3\nprint(x)   # 8"
+          },
+          {
+            "t": "h",
+            "x": "How to read x = x + 3"
+          },
+          {
+            "t": "p",
+            "x": "First the right side is computed (5 + 3 = 8), then the result is put back into x. The old value is gone."
+          },
+          {
+            "t": "h",
+            "x": "Kinds of values"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Number: 5, 3.14",
+              "String (text): \"hello\"",
+              "Boolean: True or False"
+            ]
+          },
+          {
+            "t": "h",
+            "x": "Swapping values"
+          },
+          {
+            "t": "p",
+            "x": "To swap a and b you need a third variable:"
+          },
+          {
+            "t": "code",
+            "x": "tmp = a\na = b\nb = tmp"
+          },
+          {
+            "t": "tip",
+            "x": "Common mistake: thinking x = x + 3 is a wrong equation. It is not an equation but an instruction: “increase x by 3”."
+          }
+        ]
+      },
+      "quiz": {
+        "title": {
+          "kk": "Практика: айнымалылар",
+          "ru": "Практика: переменные",
+          "en": "Practice: variables"
+        },
+        "questions": [
+          {
+            "type": "choice",
+            "level": "A",
+            "q": {
+              "ru": "Код: x = 5; x = x + 3. Чему равно x в конце?",
+              "kk": "Код: x = 5; x = x + 3. Соңында x неге тең?",
+              "en": "Code: x = 5; x = x + 3. What is x at the end?"
+            },
+            "options": [
+              "8",
+              "9",
+              "7",
+              "10"
+            ],
+            "answer": 0,
+            "explain": {
+              "ru": "Значения x по шагам: 5 → 8.",
+              "kk": "x мәндері қадам бойынша: 5 → 8.",
+              "en": "Values of x step by step: 5 → 8."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "A",
+            "q": {
+              "ru": "Код: x = 10; x = x + 4. Чему равно x в конце?",
+              "kk": "Код: x = 10; x = x + 4. Соңында x неге тең?",
+              "en": "Code: x = 10; x = x + 4. What is x at the end?"
+            },
+            "options": [
+              "15",
+              "14",
+              "13",
+              "16"
+            ],
+            "answer": 1,
+            "explain": {
+              "ru": "Значения x по шагам: 10 → 14.",
+              "kk": "x мәндері қадам бойынша: 10 → 14.",
+              "en": "Values of x step by step: 10 → 14."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "A",
+            "q": {
+              "ru": "Код: x = 7; y = x. Чему равно y?",
+              "kk": "Код: x = 7; y = x. y неге тең?",
+              "en": "Code: x = 7; y = x. What is y?"
+            },
+            "options": [
+              "7",
+              "x",
+              "8",
+              "0"
+            ],
+            "answer": 0,
+            "explain": {
+              "ru": "y получает копию значения x: 7.",
+              "kk": "y x-тің мәнінің көшірмесін алады: 7.",
+              "en": "y gets a copy of the value of x: 7."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "A",
+            "q": {
+              "ru": "В программировании знак = означает «равно», как в математике.",
+              "kk": "Бағдарламалауда = белгісі математикадағыдай «тең» дегенді білдіреді.",
+              "en": "In programming the = sign means “equals”, like in maths."
+            },
+            "answer": false,
+            "explain": {
+              "ru": "Нет: = кладёт значение в переменную, а сравнение пишется ==.",
+              "kk": "Жоқ: = мәнді айнымалыға салады, ал салыстыру == арқылы жазылады.",
+              "en": "No: = stores a value in a variable; comparison is written ==."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "A",
+            "q": {
+              "ru": "Какое значение является строкой (текстом)?",
+              "kk": "Қай мән жол (мәтін) болып табылады?",
+              "en": "Which value is a string (text)?"
+            },
+            "options": [
+              "True",
+              "3.14",
+              "\"hello\"",
+              "42"
+            ],
+            "answer": 2,
+            "explain": {
+              "ru": "Текст записывают в кавычках.",
+              "kk": "Мәтінді тырнақшаға жазады.",
+              "en": "Text is written in quotes."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "B",
+            "q": {
+              "ru": "Код: x = 4; x = x * 3; x = x - 5. Чему равно x в конце?",
+              "kk": "Код: x = 4; x = x * 3; x = x - 5. Соңында x неге тең?",
+              "en": "Code: x = 4; x = x * 3; x = x - 5. What is x at the end?"
+            },
+            "options": [
+              "8",
+              "9",
+              "7",
+              "6"
+            ],
+            "answer": 2,
+            "explain": {
+              "ru": "Значения x по шагам: 4 → 12 → 7.",
+              "kk": "x мәндері қадам бойынша: 4 → 12 → 7.",
+              "en": "Values of x step by step: 4 → 12 → 7."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "B",
+            "q": {
+              "ru": "Код: x = 6; x = x * 2; x = x - 7. Чему равно x в конце?",
+              "kk": "Код: x = 6; x = x * 2; x = x - 7. Соңында x неге тең?",
+              "en": "Code: x = 6; x = x * 2; x = x - 7. What is x at the end?"
+            },
+            "options": [
+              "7",
+              "6",
+              "4",
+              "5"
+            ],
+            "answer": 3,
+            "explain": {
+              "ru": "Значения x по шагам: 6 → 12 → 5.",
+              "kk": "x мәндері қадам бойынша: 6 → 12 → 5.",
+              "en": "Values of x step by step: 6 → 12 → 5."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "B",
+            "q": {
+              "ru": "Код: a = 3; b = 8; tmp = a; a = b; b = tmp. Чему равны a и b?",
+              "kk": "Код: a = 3; b = 8; tmp = a; a = b; b = tmp. a және b неге тең?",
+              "en": "Code: a = 3; b = 8; tmp = a; a = b; b = tmp. What are a and b?"
+            },
+            "options": [
+              "a = 3, b = 8",
+              "a = 8, b = 3",
+              "a = 8, b = 8",
+              "a = 3, b = 3"
+            ],
+            "answer": 1,
+            "explain": {
+              "ru": "Значения поменялись местами.",
+              "kk": "Мәндер орындарымен алмасты.",
+              "en": "The values have been swapped."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "B",
+            "q": {
+              "ru": "Код: a = 10; b = 4; tmp = a; a = b; b = tmp. Чему равны a и b?",
+              "kk": "Код: a = 10; b = 4; tmp = a; a = b; b = tmp. a және b неге тең?",
+              "en": "Code: a = 10; b = 4; tmp = a; a = b; b = tmp. What are a and b?"
+            },
+            "options": [
+              "a = 10, b = 4",
+              "a = 10, b = 10",
+              "a = 4, b = 4",
+              "a = 4, b = 10"
+            ],
+            "answer": 3,
+            "explain": {
+              "ru": "Значения поменялись местами.",
+              "kk": "Мәндер орындарымен алмасты.",
+              "en": "The values have been swapped."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "B",
+            "q": {
+              "ru": "Код: x = 3; y = x + 4; x = y * 2. Чему равно x в конце?",
+              "kk": "Код: x = 3; y = x + 4; x = y * 2. Соңында x неге тең?",
+              "en": "Code: x = 3; y = x + 4; x = y * 2. What is x at the end?"
+            },
+            "options": [
+              "15",
+              "13",
+              "16",
+              "14"
+            ],
+            "answer": 3,
+            "explain": {
+              "ru": "Значения x по шагам: 3 → 3 → 14.",
+              "kk": "x мәндері қадам бойынша: 3 → 3 → 14.",
+              "en": "Values of x step by step: 3 → 3 → 14."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "C",
+            "q": {
+              "ru": "Код: a = 2; b = a + 5; a = a + b; b = b - a. Чему равно b в конце?",
+              "kk": "Код: a = 2; b = a + 5; a = a + b; b = b - a. Соңында b неге тең?",
+              "en": "Code: a = 2; b = a + 5; a = a + b; b = b - a. What is b at the end?"
+            },
+            "options": [
+              "0",
+              "-2",
+              "-3",
+              "-1"
+            ],
+            "answer": 1,
+            "explain": {
+              "ru": "Значения b по шагам: 7 → 7 → -2.",
+              "kk": "b мәндері қадам бойынша: 7 → 7 → -2.",
+              "en": "Values of b step by step: 7 → 7 → -2."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "C",
+            "q": {
+              "ru": "Код: a = 4; b = a + 3; a = a + b; b = b - a. Чему равно b в конце?",
+              "kk": "Код: a = 4; b = a + 3; a = a + b; b = b - a. Соңында b неге тең?",
+              "en": "Code: a = 4; b = a + 3; a = a + b; b = b - a. What is b at the end?"
+            },
+            "options": [
+              "-4",
+              "-5",
+              "-3",
+              "-2"
+            ],
+            "answer": 0,
+            "explain": {
+              "ru": "Значения b по шагам: 7 → 7 → -4.",
+              "kk": "b мәндері қадам бойынша: 7 → 7 → -4.",
+              "en": "Values of b step by step: 7 → 7 → -4."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "C",
+            "q": {
+              "ru": "Код: n = 0; n = n + 3; n = n + 3; n = n * 4. Чему равно n в конце?",
+              "kk": "Код: n = 0; n = n + 3; n = n + 3; n = n * 4. Соңында n неге тең?",
+              "en": "Code: n = 0; n = n + 3; n = n + 3; n = n * 4. What is n at the end?"
+            },
+            "options": [
+              "26",
+              "24",
+              "23",
+              "25"
+            ],
+            "answer": 1,
+            "explain": {
+              "ru": "Значения n по шагам: 0 → 3 → 6 → 24.",
+              "kk": "n мәндері қадам бойынша: 0 → 3 → 6 → 24.",
+              "en": "Values of n step by step: 0 → 3 → 6 → 24."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "C",
+            "q": {
+              "ru": "Сколько присваиваний нужно, чтобы поменять местами две переменные с помощью третьей?",
+              "kk": "Үшінші айнымалының көмегімен екі айнымалыны алмастыруға неше меншіктеу керек?",
+              "en": "How many assignments are needed to swap two variables using a third one?"
+            },
+            "options": [
+              "1",
+              "3",
+              "2",
+              "4"
+            ],
+            "answer": 1,
+            "explain": {
+              "ru": "tmp = a; a = b; b = tmp: три присваивания.",
+              "kk": "tmp = a; a = b; b = tmp: үш меншіктеу.",
+              "en": "tmp = a; a = b; b = tmp: three assignments."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "C",
+            "q": {
+              "ru": "Код: x = 5; y = x; x = 9. Чему равны x и y?",
+              "kk": "Код: x = 5; y = x; x = 9. x және y неге тең?",
+              "en": "Code: x = 5; y = x; x = 9. What are x and y?"
+            },
+            "options": [
+              "x = 5, y = 9",
+              "x = 5, y = 5",
+              "x = 9, y = 9",
+              "x = 9, y = 5"
+            ],
+            "answer": 3,
+            "explain": {
+              "ru": "y сохранил копию старого значения 5.",
+              "kk": "y ескі 5 мәнінің көшірмесін сақтап қалды.",
+              "en": "y kept a copy of the old value, 5."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "conditions",
+      "minutes": 12,
+      "title": {
+        "kk": "Шарттар (if)",
+        "ru": "Условия (if)",
+        "en": "Conditions (if)"
+      },
+      "content": {
+        "kk": [
+          {
+            "t": "p",
+            "x": "Шарт бағдарламаға таңдау мүмкіндігін береді: өрнек ақиқат болғанда ғана әрекет орындалады."
+          },
+          {
+            "t": "img",
+            "src": "assets/img/if-flow.svg",
+            "alt": {
+              "kk": "Блок-схема: x > 10 болса «көп», әйтпесе «аз» шығады",
+              "ru": "Блок-схема: если x > 10 — выводим «много», иначе «мало»",
+              "en": "Flowchart: if x > 10 print “many”, otherwise “few”"
+            }
+          },
+          {
+            "t": "h",
+            "x": "if / else құрылымы"
+          },
+          {
+            "t": "code",
+            "x": "if x > 10:\n    print(\"көп\")\nelse:\n    print(\"аз\")"
+          },
+          {
+            "t": "p",
+            "x": "x 10-нан үлкен болса, «көп» шығады, әйтпесе — «аз»."
+          },
+          {
+            "t": "h",
+            "x": "Салыстыру операторлары"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "> үлкен, < кіші",
+              "== тең (екі белгі!), != тең емес",
+              ">= үлкен немесе тең, <= кіші немесе тең"
+            ]
+          },
+          {
+            "t": "h",
+            "x": "and, or, not"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "and — екі шарт та ақиқат болғанда ақиқат",
+              "or — кемінде біреуі ақиқат болса ақиқат",
+              "not — ақиқатты жалғанға ауыстырады"
+            ]
+          },
+          {
+            "t": "p",
+            "x": "Мысал: 18 <= age and age < 65 — жасы 18-ден 64-ке дейін болса ақиқат."
+          },
+          {
+            "t": "h",
+            "x": "Бірнеше тармақ"
+          },
+          {
+            "t": "code",
+            "x": "if score >= 90:\n    grade = 5\nelif score >= 75:\n    grade = 4\nelse:\n    grade = 3"
+          },
+          {
+            "t": "p",
+            "x": "Шарттар жоғарыдан төмен тексеріледі, бірінші сәйкес келген тармақ орындалады."
+          },
+          {
+            "t": "tip",
+            "x": "Жиі қате: = және == белгілерін шатастыру. Бір = мән салады, екі == салыстырады."
+          }
+        ],
+        "ru": [
+          {
+            "t": "p",
+            "x": "Условие позволяет программе выбирать: действие выполняется только тогда, когда выражение истинно."
+          },
+          {
+            "t": "img",
+            "src": "assets/img/if-flow.svg",
+            "alt": {
+              "kk": "Блок-схема: x > 10 болса «көп», әйтпесе «аз» шығады",
+              "ru": "Блок-схема: если x > 10 — выводим «много», иначе «мало»",
+              "en": "Flowchart: if x > 10 print “many”, otherwise “few”"
+            }
+          },
+          {
+            "t": "h",
+            "x": "Конструкция if / else"
+          },
+          {
+            "t": "code",
+            "x": "if x > 10:\n    print(\"много\")\nelse:\n    print(\"мало\")"
+          },
+          {
+            "t": "p",
+            "x": "Если x больше 10, выводится «много», иначе — «мало»."
+          },
+          {
+            "t": "h",
+            "x": "Операторы сравнения"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "> больше, < меньше",
+              "== равно (два знака!), != не равно",
+              ">= больше или равно, <= меньше или равно"
+            ]
+          },
+          {
+            "t": "h",
+            "x": "and, or, not"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "and — истинно, когда истинны оба условия",
+              "or — истинно, когда истинно хотя бы одно",
+              "not — меняет истину на ложь"
+            ]
+          },
+          {
+            "t": "p",
+            "x": "Пример: 18 <= age and age < 65 — истина для возраста от 18 до 64."
+          },
+          {
+            "t": "h",
+            "x": "Несколько веток"
+          },
+          {
+            "t": "code",
+            "x": "if score >= 90:\n    grade = 5\nelif score >= 75:\n    grade = 4\nelse:\n    grade = 3"
+          },
+          {
+            "t": "p",
+            "x": "Условия проверяются сверху вниз, выполняется первая подходящая ветка."
+          },
+          {
+            "t": "tip",
+            "x": "Частая ошибка: путать = и ==. Один знак = кладёт значение, два == сравнивают."
+          }
+        ],
+        "en": [
+          {
+            "t": "p",
+            "x": "A condition lets a program choose: an action runs only when an expression is true."
+          },
+          {
+            "t": "img",
+            "src": "assets/img/if-flow.svg",
+            "alt": {
+              "kk": "Блок-схема: x > 10 болса «көп», әйтпесе «аз» шығады",
+              "ru": "Блок-схема: если x > 10 — выводим «много», иначе «мало»",
+              "en": "Flowchart: if x > 10 print “many”, otherwise “few”"
+            }
+          },
+          {
+            "t": "h",
+            "x": "The if / else structure"
+          },
+          {
+            "t": "code",
+            "x": "if x > 10:\n    print(\"many\")\nelse:\n    print(\"few\")"
+          },
+          {
+            "t": "p",
+            "x": "If x is greater than 10, “many” is printed, otherwise “few”."
+          },
+          {
+            "t": "h",
+            "x": "Comparison operators"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "> greater than, < less than",
+              "== equal to (two signs!), != not equal to",
+              ">= greater than or equal, <= less than or equal"
+            ]
+          },
+          {
+            "t": "h",
+            "x": "and, or, not"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "and — true when both conditions are true",
+              "or — true when at least one is true",
+              "not — turns true into false"
+            ]
+          },
+          {
+            "t": "p",
+            "x": "Example: 18 <= age and age < 65 is true for ages 18 to 64."
+          },
+          {
+            "t": "h",
+            "x": "Several branches"
+          },
+          {
+            "t": "code",
+            "x": "if score >= 90:\n    grade = 5\nelif score >= 75:\n    grade = 4\nelse:\n    grade = 3"
+          },
+          {
+            "t": "p",
+            "x": "Conditions are checked from top to bottom and the first matching branch runs."
+          },
+          {
+            "t": "tip",
+            "x": "Common mistake: mixing up = and ==. One = stores a value, two == compare."
+          }
+        ]
+      },
+      "quiz": {
+        "title": {
+          "kk": "Практика: шарттар",
+          "ru": "Практика: условия",
+          "en": "Practice: conditions"
+        },
+        "questions": [
+          {
+            "type": "tf",
+            "level": "A",
+            "q": {
+              "ru": "При x = 15 условие x > 10 истинно.",
+              "kk": "x = 15 болғанда x > 10 шарты ақиқат.",
+              "en": "When x = 15, the condition x > 10 is true."
+            },
+            "answer": true,
+            "explain": {
+              "ru": "15 > 10 → True.",
+              "kk": "15 > 10 → True.",
+              "en": "15 > 10 → True."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "A",
+            "q": {
+              "ru": "При x = 7 условие x > 10 истинно.",
+              "kk": "x = 7 болғанда x > 10 шарты ақиқат.",
+              "en": "When x = 7, the condition x > 10 is true."
+            },
+            "answer": false,
+            "explain": {
+              "ru": "7 > 10 → False.",
+              "kk": "7 > 10 → False.",
+              "en": "7 > 10 → False."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "A",
+            "q": {
+              "ru": "При x = 10 условие x > 10 истинно.",
+              "kk": "x = 10 болғанда x > 10 шарты ақиқат.",
+              "en": "When x = 10, the condition x > 10 is true."
+            },
+            "answer": false,
+            "explain": {
+              "ru": "10 > 10 → False.",
+              "kk": "10 > 10 → False.",
+              "en": "10 > 10 → False."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "A",
+            "q": {
+              "ru": "Какой знак проверяет равенство двух значений?",
+              "kk": "Екі мәннің теңдігін қай белгі тексереді?",
+              "en": "Which sign tests whether two values are equal?"
+            },
+            "options": [
+              "=",
+              "==",
+              "=>",
+              "!="
+            ],
+            "answer": 1,
+            "explain": {
+              "ru": "Один знак = кладёт значение, два знака == сравнивают.",
+              "kk": "Бір = мәнді салады, екі == салыстырады.",
+              "en": "One = stores a value, two == compare."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "A",
+            "q": {
+              "ru": "Какой оператор означает «не равно»?",
+              "kk": "Қай оператор «тең емес» дегенді білдіреді?",
+              "en": "Which operator means “not equal”?"
+            },
+            "options": [
+              "=>",
+              "!=",
+              "==",
+              "=!"
+            ],
+            "answer": 1,
+            "explain": {
+              "ru": "!= проверяет, что значения различны.",
+              "kk": "!= мәндердің әртүрлі екенін тексереді.",
+              "en": "!= checks that the values differ."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "B",
+            "q": {
+              "ru": "Оценка: если score >= 90 — 5, иначе если score >= 75 — 4, иначе 3. Какая оценка при score = 92?",
+              "kk": "Баға: score >= 90 болса — 5, әйтпесе score >= 75 болса — 4, әйтпесе 3. score = 92 болғанда қандай баға?",
+              "en": "Grade rule: if score >= 90 then 5, else if score >= 75 then 4, else 3. What is the grade when score = 92?"
+            },
+            "options": [
+              "2",
+              "4",
+              "5",
+              "3"
+            ],
+            "answer": 2,
+            "explain": {
+              "ru": "Проверяем сверху вниз, первая подходящая ветка даёт 5.",
+              "kk": "Жоғарыдан төмен тексереміз, бірінші сәйкес тармақ 5 береді.",
+              "en": "Check from top to bottom: the first matching branch gives 5."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "B",
+            "q": {
+              "ru": "Оценка: если score >= 90 — 5, иначе если score >= 75 — 4, иначе 3. Какая оценка при score = 75?",
+              "kk": "Баға: score >= 90 болса — 5, әйтпесе score >= 75 болса — 4, әйтпесе 3. score = 75 болғанда қандай баға?",
+              "en": "Grade rule: if score >= 90 then 5, else if score >= 75 then 4, else 3. What is the grade when score = 75?"
+            },
+            "options": [
+              "3",
+              "5",
+              "2",
+              "4"
+            ],
+            "answer": 3,
+            "explain": {
+              "ru": "Проверяем сверху вниз, первая подходящая ветка даёт 4.",
+              "kk": "Жоғарыдан төмен тексереміз, бірінші сәйкес тармақ 4 береді.",
+              "en": "Check from top to bottom: the first matching branch gives 4."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "B",
+            "q": {
+              "ru": "Оценка: если score >= 90 — 5, иначе если score >= 75 — 4, иначе 3. Какая оценка при score = 74?",
+              "kk": "Баға: score >= 90 болса — 5, әйтпесе score >= 75 болса — 4, әйтпесе 3. score = 74 болғанда қандай баға?",
+              "en": "Grade rule: if score >= 90 then 5, else if score >= 75 then 4, else 3. What is the grade when score = 74?"
+            },
+            "options": [
+              "5",
+              "3",
+              "2",
+              "4"
+            ],
+            "answer": 1,
+            "explain": {
+              "ru": "Проверяем сверху вниз, первая подходящая ветка даёт 3.",
+              "kk": "Жоғарыдан төмен тексереміз, бірінші сәйкес тармақ 3 береді.",
+              "en": "Check from top to bottom: the first matching branch gives 3."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "B",
+            "q": {
+              "ru": "Чему равно выражение age >= 18 and age < 65 при age = 17?",
+              "kk": "age = 17 болғанда age >= 18 and age < 65 өрнегі неге тең?",
+              "en": "What is age >= 18 and age < 65 when age = 17?"
+            },
+            "options": [
+              "True",
+              {
+                "ru": "Ошибка",
+                "kk": "Қате",
+                "en": "Error"
+              },
+              "False"
+            ],
+            "answer": 2,
+            "explain": {
+              "ru": "Оба условия должны быть истинны: False and True → False.",
+              "kk": "Екі шарт та ақиқат болуы керек: False and True → False.",
+              "en": "Both conditions must be true: False and True → False."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "B",
+            "q": {
+              "ru": "Чему равно выражение age >= 18 and age < 65 при age = 40?",
+              "kk": "age = 40 болғанда age >= 18 and age < 65 өрнегі неге тең?",
+              "en": "What is age >= 18 and age < 65 when age = 40?"
+            },
+            "options": [
+              "False",
+              {
+                "ru": "Ошибка",
+                "kk": "Қате",
+                "en": "Error"
+              },
+              "True"
+            ],
+            "answer": 2,
+            "explain": {
+              "ru": "Оба условия должны быть истинны: True and True → True.",
+              "kk": "Екі шарт та ақиқат болуы керек: True and True → True.",
+              "en": "Both conditions must be true: True and True → True."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "C",
+            "q": {
+              "ru": "Код: если t < 0 — печатать «мороз», иначе если t < 15 — «прохладно», иначе — «тепло». Что напечатается при t = -5?",
+              "kk": "Код: t < 0 болса — «аяз», әйтпесе t < 15 болса — «салқын», әйтпесе — «жылы» шығады. t = -5 болғанда не шығады?",
+              "en": "Code: if t < 0 print “frost”, else if t < 15 print “cool”, else print “warm”. What is printed when t = -5?"
+            },
+            "options": [
+              {
+                "ru": "ничего не выведется",
+                "kk": "ештеңе шықпайды",
+                "en": "nothing is printed"
+              },
+              {
+                "ru": "тепло",
+                "kk": "жылы",
+                "en": "warm"
+              },
+              {
+                "ru": "прохладно",
+                "kk": "салқын",
+                "en": "cool"
+              },
+              {
+                "ru": "мороз",
+                "kk": "аяз",
+                "en": "frost"
+              }
+            ],
+            "answer": 3,
+            "explain": {
+              "ru": "Проверяем по порядку сверху вниз: выполняется первая подходящая ветка.",
+              "kk": "Жоғарыдан төмен тексереміз: бірінші сәйкес тармақ орындалады.",
+              "en": "Check from top to bottom: the first matching branch runs."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "C",
+            "q": {
+              "ru": "Код: если t < 0 — печатать «мороз», иначе если t < 15 — «прохладно», иначе — «тепло». Что напечатается при t = 10?",
+              "kk": "Код: t < 0 болса — «аяз», әйтпесе t < 15 болса — «салқын», әйтпесе — «жылы» шығады. t = 10 болғанда не шығады?",
+              "en": "Code: if t < 0 print “frost”, else if t < 15 print “cool”, else print “warm”. What is printed when t = 10?"
+            },
+            "options": [
+              {
+                "ru": "тепло",
+                "kk": "жылы",
+                "en": "warm"
+              },
+              {
+                "ru": "прохладно",
+                "kk": "салқын",
+                "en": "cool"
+              },
+              {
+                "ru": "мороз",
+                "kk": "аяз",
+                "en": "frost"
+              },
+              {
+                "ru": "ничего не выведется",
+                "kk": "ештеңе шықпайды",
+                "en": "nothing is printed"
+              }
+            ],
+            "answer": 1,
+            "explain": {
+              "ru": "Проверяем по порядку сверху вниз: выполняется первая подходящая ветка.",
+              "kk": "Жоғарыдан төмен тексереміз: бірінші сәйкес тармақ орындалады.",
+              "en": "Check from top to bottom: the first matching branch runs."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "C",
+            "q": {
+              "ru": "Код: если t < 0 — печатать «мороз», иначе если t < 15 — «прохладно», иначе — «тепло». Что напечатается при t = 15?",
+              "kk": "Код: t < 0 болса — «аяз», әйтпесе t < 15 болса — «салқын», әйтпесе — «жылы» шығады. t = 15 болғанда не шығады?",
+              "en": "Code: if t < 0 print “frost”, else if t < 15 print “cool”, else print “warm”. What is printed when t = 15?"
+            },
+            "options": [
+              {
+                "ru": "тепло",
+                "kk": "жылы",
+                "en": "warm"
+              },
+              {
+                "ru": "ничего не выведется",
+                "kk": "ештеңе шықпайды",
+                "en": "nothing is printed"
+              },
+              {
+                "ru": "прохладно",
+                "kk": "салқын",
+                "en": "cool"
+              },
+              {
+                "ru": "мороз",
+                "kk": "аяз",
+                "en": "frost"
+              }
+            ],
+            "answer": 0,
+            "explain": {
+              "ru": "Проверяем по порядку сверху вниз: выполняется первая подходящая ветка.",
+              "kk": "Жоғарыдан төмен тексереміз: бірінші сәйкес тармақ орындалады.",
+              "en": "Check from top to bottom: the first matching branch runs."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "C",
+            "q": {
+              "ru": "Чему равно выражение x < 0 or x > 100 при x = 150?",
+              "kk": "x = 150 болғанда x < 0 or x > 100 өрнегі неге тең?",
+              "en": "What is x < 0 or x > 100 when x = 150?"
+            },
+            "options": [
+              {
+                "ru": "Ошибка",
+                "kk": "Қате",
+                "en": "Error"
+              },
+              "True",
+              "False"
+            ],
+            "answer": 1,
+            "explain": {
+              "ru": "Достаточно, чтобы одно условие было истинным: False or True → True.",
+              "kk": "Біреуі ақиқат болса жеткілікті: False or True → True.",
+              "en": "One true condition is enough: False or True → True."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "C",
+            "q": {
+              "ru": "Чему равно выражение x < 0 or x > 100 при x = 50?",
+              "kk": "x = 50 болғанда x < 0 or x > 100 өрнегі неге тең?",
+              "en": "What is x < 0 or x > 100 when x = 50?"
+            },
+            "options": [
+              "False",
+              {
+                "ru": "Ошибка",
+                "kk": "Қате",
+                "en": "Error"
+              },
+              "True"
+            ],
+            "answer": 0,
+            "explain": {
+              "ru": "Достаточно, чтобы одно условие было истинным: False or False → False.",
+              "kk": "Біреуі ақиқат болса жеткілікті: False or False → False.",
+              "en": "One true condition is enough: False or False → False."
+            }
+          }
+        ]
+      }
     }
   ],
   "quiz": {
