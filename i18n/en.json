@@ -120,5 +120,6 @@
   "quiz.levelA": "A — basic",
   "quiz.levelB": "B — medium",
   "quiz.levelC": "C — advanced",
-  "lesson.practice": "Practice this topic ({n})"
+  "lesson.practice": "Practice this topic ({n})",
+  "footer.independent": "Learning project: not affiliated with government bodies or Samruk-Kazyna."
 }

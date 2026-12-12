@@ -58,7 +58,7 @@ function renderHeader(path) {
 
 function renderFooter() {
   document.getElementById('skip').textContent = t('skip');
-  document.getElementById('footer').innerHTML = `<p><strong>${esc(t('slogan'))}</strong></p><p>${esc(t('footer.sample'))}</p><p>${esc(t('footer.rights', { year: new Date().getFullYear() }))}</p>`;
+  document.getElementById('footer').innerHTML = `<p><strong>${esc(t('slogan'))}</strong></p><p>${esc(t('footer.sample'))}</p><p>${esc(t('footer.independent'))}</p><p>${esc(t('footer.rights', { year: new Date().getFullYear() }))}</p>`;
 }
 
 async function renderPage() {
