@@ -118,6 +118,1142 @@
           }
         ]
       }
+    },
+    {
+      "id": "smart-goals",
+      "minutes": 10,
+      "title": {
+        "kk": "Мақсат: SMART әдісі",
+        "ru": "Цели: метод SMART",
+        "en": "Goals: the SMART method"
+      },
+      "content": {
+        "kk": [
+          {
+            "t": "p",
+            "x": "«Жақсырақ оқығым келеді» деген мақсат жақсы естіледі, бірақ не істеу керегі белгісіз. SMART әдісі тілекті жоспарға айналдырады."
+          },
+          {
+            "t": "img",
+            "src": "assets/img/smart.svg",
+            "alt": {
+              "kk": "SMART: S, M, A, R, T — мақсаттың бес қасиеті",
+              "ru": "SMART: S, M, A, R, T — пять свойств цели",
+              "en": "SMART: S, M, A, R, T — the five properties of a goal"
+            }
+          },
+          {
+            "t": "h",
+            "x": "Жақсы мақсаттың бес қасиеті"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "S (Specific) — нақты: нақты нені істейтініңіз түсінікті",
+              "M (Measurable) — өлшенетін: прогресті көрсететін сан бар",
+              "A (Achievable) — қол жетімді: сіздің мүмкіндігіңізбен орындауға болады",
+              "R (Relevant) — маңызды: сіз үшін шынымен маңызды нәрсемен байланысты",
+              "T (Time-bound) — уақытпен шектелген: мерзімі бар"
+            ]
+          },
+          {
+            "t": "h",
+            "x": "Мысал"
+          },
+          {
+            "t": "p",
+            "x": "Әлсіз мақсат: «ағылшын тілін үйренгім келеді». SMART мақсат: «3 айда күніне 15 минут айналысып, 300 жаңа ағылшын сөзін үйренемін, сонда мамандығым бойынша мақалаларды оқи аламын»."
+          },
+          {
+            "t": "h",
+            "x": "Өз мақсатыңызды қалай жазу керек"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Не қалайтыныңызды жазыңыз",
+              "Сан қосыңыз (қанша?)",
+              "Мерзім қосыңыз (қай күнге дейін?)",
+              "Кестеңізге сәйкес келетінін тексеріңіз",
+              "Апталық қадамдарға бөліңіз"
+            ]
+          },
+          {
+            "t": "tip",
+            "x": "Мақсат тым үлкен көрінсе, одан бас тартпай, қадамды кішірейтіңіз: күніне 15 минут «бір күні үш сағаттан» жақсы."
+          }
+        ],
+        "ru": [
+          {
+            "t": "p",
+            "x": "Цель «хочу лучше учиться» звучит хорошо, но непонятно, что делать. Метод SMART помогает превратить желание в план."
+          },
+          {
+            "t": "img",
+            "src": "assets/img/smart.svg",
+            "alt": {
+              "kk": "SMART: S, M, A, R, T — мақсаттың бес қасиеті",
+              "ru": "SMART: S, M, A, R, T — пять свойств цели",
+              "en": "SMART: S, M, A, R, T — the five properties of a goal"
+            }
+          },
+          {
+            "t": "h",
+            "x": "Пять свойств хорошей цели"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "S (Specific) — конкретная: ясно, что именно вы делаете",
+              "M (Measurable) — измеримая: есть число, по которому видно прогресс",
+              "A (Achievable) — достижимая: реально сделать при ваших ресурсах",
+              "R (Relevant) — значимая: связана с тем, что вам действительно важно",
+              "T (Time-bound) — ограниченная по времени: есть срок"
+            ]
+          },
+          {
+            "t": "h",
+            "x": "Пример"
+          },
+          {
+            "t": "p",
+            "x": "Слабая цель: «хочу выучить английский». SMART-цель: «За 3 месяца я выучу 300 новых английских слов, занимаясь по 15 минут в день, чтобы читать статьи по специальности»."
+          },
+          {
+            "t": "h",
+            "x": "Как составить свою цель"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Напишите, чего хотите",
+              "Добавьте число (сколько?)",
+              "Добавьте срок (до какого дня?)",
+              "Проверьте, реально ли это в вашем графике",
+              "Разбейте на недельные шаги"
+            ]
+          },
+          {
+            "t": "tip",
+            "x": "Если цель кажется слишком большой, уменьшите шаг, а не отказывайтесь от неё: 15 минут в день лучше, чем «когда-нибудь по три часа»."
+          }
+        ],
+        "en": [
+          {
+            "t": "p",
+            "x": "A goal like “I want to study better” sounds nice, but it does not say what to do. The SMART method turns a wish into a plan."
+          },
+          {
+            "t": "img",
+            "src": "assets/img/smart.svg",
+            "alt": {
+              "kk": "SMART: S, M, A, R, T — мақсаттың бес қасиеті",
+              "ru": "SMART: S, M, A, R, T — пять свойств цели",
+              "en": "SMART: S, M, A, R, T — the five properties of a goal"
+            }
+          },
+          {
+            "t": "h",
+            "x": "Five properties of a good goal"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "S (Specific): it is clear what exactly you do",
+              "M (Measurable): there is a number that shows progress",
+              "A (Achievable): you can really do it with your resources",
+              "R (Relevant): it connects to what truly matters to you",
+              "T (Time-bound): it has a deadline"
+            ]
+          },
+          {
+            "t": "h",
+            "x": "Example"
+          },
+          {
+            "t": "p",
+            "x": "A weak goal: “I want to learn English.” A SMART goal: “In 3 months I will learn 300 new English words, 15 minutes a day, so I can read articles in my field.”"
+          },
+          {
+            "t": "h",
+            "x": "How to write your own goal"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Write what you want",
+              "Add a number (how much?)",
+              "Add a deadline (by which day?)",
+              "Check that it fits your schedule",
+              "Split it into weekly steps"
+            ]
+          },
+          {
+            "t": "tip",
+            "x": "If a goal feels too big, make the step smaller instead of giving up: 15 minutes a day beats “three hours someday”."
+          }
+        ]
+      },
+      "quiz": {
+        "title": {
+          "kk": "Практика: SMART мақсаттар",
+          "ru": "Практика: SMART-цели",
+          "en": "Practice: SMART goals"
+        },
+        "questions": [
+          {
+            "type": "choice",
+            "level": "A",
+            "q": {
+              "ru": "Что означает буква S в SMART?",
+              "kk": "SMART-тағы S әрпі нені білдіреді?",
+              "en": "What does the letter S stand for in SMART?"
+            },
+            "options": [
+              {
+                "ru": "Конкретная",
+                "kk": "Нақты",
+                "en": "Specific"
+              },
+              {
+                "ru": "Измеримая",
+                "kk": "Өлшенетін",
+                "en": "Measurable"
+              },
+              {
+                "ru": "Значимая",
+                "kk": "Маңызды",
+                "en": "Relevant"
+              },
+              {
+                "ru": "Достижимая",
+                "kk": "Қол жетімді",
+                "en": "Achievable"
+              }
+            ],
+            "answer": 0,
+            "explain": {
+              "ru": "S — Конкретная.",
+              "kk": "S — Нақты.",
+              "en": "S — Specific."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "A",
+            "q": {
+              "ru": "Что означает буква M в SMART?",
+              "kk": "SMART-тағы M әрпі нені білдіреді?",
+              "en": "What does the letter M stand for in SMART?"
+            },
+            "options": [
+              {
+                "ru": "Достижимая",
+                "kk": "Қол жетімді",
+                "en": "Achievable"
+              },
+              {
+                "ru": "Значимая",
+                "kk": "Маңызды",
+                "en": "Relevant"
+              },
+              {
+                "ru": "Конкретная",
+                "kk": "Нақты",
+                "en": "Specific"
+              },
+              {
+                "ru": "Измеримая",
+                "kk": "Өлшенетін",
+                "en": "Measurable"
+              }
+            ],
+            "answer": 3,
+            "explain": {
+              "ru": "M — Измеримая.",
+              "kk": "M — Өлшенетін.",
+              "en": "M — Measurable."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "A",
+            "q": {
+              "ru": "Что означает буква A в SMART?",
+              "kk": "SMART-тағы A әрпі нені білдіреді?",
+              "en": "What does the letter A stand for in SMART?"
+            },
+            "options": [
+              {
+                "ru": "Конкретная",
+                "kk": "Нақты",
+                "en": "Specific"
+              },
+              {
+                "ru": "Измеримая",
+                "kk": "Өлшенетін",
+                "en": "Measurable"
+              },
+              {
+                "ru": "Значимая",
+                "kk": "Маңызды",
+                "en": "Relevant"
+              },
+              {
+                "ru": "Достижимая",
+                "kk": "Қол жетімді",
+                "en": "Achievable"
+              }
+            ],
+            "answer": 3,
+            "explain": {
+              "ru": "A — Достижимая.",
+              "kk": "A — Қол жетімді.",
+              "en": "A — Achievable."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "A",
+            "q": {
+              "ru": "Что означает буква R в SMART?",
+              "kk": "SMART-тағы R әрпі нені білдіреді?",
+              "en": "What does the letter R stand for in SMART?"
+            },
+            "options": [
+              {
+                "ru": "Достижимая",
+                "kk": "Қол жетімді",
+                "en": "Achievable"
+              },
+              {
+                "ru": "Значимая",
+                "kk": "Маңызды",
+                "en": "Relevant"
+              },
+              {
+                "ru": "Конкретная",
+                "kk": "Нақты",
+                "en": "Specific"
+              },
+              {
+                "ru": "Измеримая",
+                "kk": "Өлшенетін",
+                "en": "Measurable"
+              }
+            ],
+            "answer": 1,
+            "explain": {
+              "ru": "R — Значимая.",
+              "kk": "R — Маңызды.",
+              "en": "R — Relevant."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "A",
+            "q": {
+              "ru": "Что означает буква T в SMART?",
+              "kk": "SMART-тағы T әрпі нені білдіреді?",
+              "en": "What does the letter T stand for in SMART?"
+            },
+            "options": [
+              {
+                "ru": "Конкретная",
+                "kk": "Нақты",
+                "en": "Specific"
+              },
+              {
+                "ru": "Ограниченная по времени",
+                "kk": "Уақытпен шектелген",
+                "en": "Time-bound"
+              },
+              {
+                "ru": "Измеримая",
+                "kk": "Өлшенетін",
+                "en": "Measurable"
+              },
+              {
+                "ru": "Достижимая",
+                "kk": "Қол жетімді",
+                "en": "Achievable"
+              }
+            ],
+            "answer": 1,
+            "explain": {
+              "ru": "T — Ограниченная по времени.",
+              "kk": "T — Уақытпен шектелген.",
+              "en": "T — Time-bound."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "B",
+            "q": {
+              "ru": "Цель «хочу больше читать» соответствует методу SMART.",
+              "kk": "«Көбірек оқығым келеді» мақсаты SMART әдісіне сәйкес.",
+              "en": "The goal “I want to read more” fits the SMART method."
+            },
+            "answer": false,
+            "explain": {
+              "ru": "В ней нет числа и срока.",
+              "kk": "Онда сан да, мерзім де жоқ.",
+              "en": "It has no number and no deadline."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "B",
+            "q": {
+              "ru": "Цель с числом и сроком проще проверить.",
+              "kk": "Саны мен мерзімі бар мақсатты тексеру оңай.",
+              "en": "A goal with a number and a deadline is easier to check."
+            },
+            "answer": true,
+            "explain": {
+              "ru": "Число и срок показывают, выполнена ли цель.",
+              "kk": "Сан мен мерзім мақсаттың орындалғанын көрсетеді.",
+              "en": "The number and deadline show whether the goal is done."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "B",
+            "q": {
+              "ru": "Чем труднее цель и чем меньше она связана с реальностью, тем лучше.",
+              "kk": "Мақсат неғұрлым қиын әрі шындықтан алыс болса, соғұрлым жақсы.",
+              "en": "The harder a goal is and the less realistic, the better."
+            },
+            "answer": false,
+            "explain": {
+              "ru": "Цель должна быть достижимой при ваших ресурсах.",
+              "kk": "Мақсат сіздің мүмкіндігіңізбен орындалатын болуы керек.",
+              "en": "A goal must be achievable with your resources."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "B",
+            "q": {
+              "ru": "Большую цель можно разбить на недельные шаги.",
+              "kk": "Үлкен мақсатты апталық қадамдарға бөлуге болады.",
+              "en": "A big goal can be split into weekly steps."
+            },
+            "answer": true,
+            "explain": {
+              "ru": "Небольшие шаги делают цель выполнимой.",
+              "kk": "Шағын қадамдар мақсатты орындауға болатын етеді.",
+              "en": "Small steps make a goal doable."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "B",
+            "q": {
+              "ru": "Буква T в SMART означает, что у цели есть срок.",
+              "kk": "SMART-тағы T әрпі мақсаттың мерзімі бар екенін білдіреді.",
+              "en": "The letter T in SMART means the goal has a deadline."
+            },
+            "answer": true,
+            "explain": {
+              "ru": "Time-bound — ограниченная по времени.",
+              "kk": "Time-bound — уақытпен шектелген.",
+              "en": "Time-bound means limited in time."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "C",
+            "q": {
+              "ru": "Цель: «Я хочу лучше знать английский к концу июня». Чего не хватает?",
+              "kk": "Мақсат: «Маусымның соңына қарай ағылшын тілін жақсырақ білгім келеді». Не жетіспейді?",
+              "en": "Goal: “I want to know English better by the end of June.” What is missing?"
+            },
+            "options": [
+              {
+                "ru": "Конкретная",
+                "kk": "Нақты",
+                "en": "Specific"
+              },
+              {
+                "ru": "Достижимая",
+                "kk": "Қол жетімді",
+                "en": "Achievable"
+              },
+              {
+                "ru": "Измеримая",
+                "kk": "Өлшенетін",
+                "en": "Measurable"
+              },
+              {
+                "ru": "Ограниченная по времени",
+                "kk": "Уақытпен шектелген",
+                "en": "Time-bound"
+              }
+            ],
+            "answer": 2,
+            "explain": {
+              "ru": "Это свойство цели отсутствует или нарушено.",
+              "kk": "Мақсаттың бұл қасиеті жоқ немесе бұзылған.",
+              "en": "This property of the goal is missing or broken."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "C",
+            "q": {
+              "ru": "Цель: «Я буду учить по 10 английских слов каждый день». Чего не хватает?",
+              "kk": "Мақсат: «Мен күн сайын 10 ағылшын сөзін үйренемін». Не жетіспейді?",
+              "en": "Goal: “I will learn 10 English words every day.” What is missing?"
+            },
+            "options": [
+              {
+                "ru": "Достижимая",
+                "kk": "Қол жетімді",
+                "en": "Achievable"
+              },
+              {
+                "ru": "Ограниченная по времени",
+                "kk": "Уақытпен шектелген",
+                "en": "Time-bound"
+              },
+              {
+                "ru": "Измеримая",
+                "kk": "Өлшенетін",
+                "en": "Measurable"
+              },
+              {
+                "ru": "Конкретная",
+                "kk": "Нақты",
+                "en": "Specific"
+              }
+            ],
+            "answer": 1,
+            "explain": {
+              "ru": "Это свойство цели отсутствует или нарушено.",
+              "kk": "Мақсаттың бұл қасиеті жоқ немесе бұзылған.",
+              "en": "This property of the goal is missing or broken."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "C",
+            "q": {
+              "ru": "Цель: «Я выучу 500 английских слов за один день». Какое свойство нарушено?",
+              "kk": "Мақсат: «Мен бір күнде 500 ағылшын сөзін үйренемін». Қай қасиет бұзылған?",
+              "en": "Goal: “I will learn 500 English words in one day.” Which property is broken?"
+            },
+            "options": [
+              {
+                "ru": "Измеримая",
+                "kk": "Өлшенетін",
+                "en": "Measurable"
+              },
+              {
+                "ru": "Ограниченная по времени",
+                "kk": "Уақытпен шектелген",
+                "en": "Time-bound"
+              },
+              {
+                "ru": "Достижимая",
+                "kk": "Қол жетімді",
+                "en": "Achievable"
+              },
+              {
+                "ru": "Конкретная",
+                "kk": "Нақты",
+                "en": "Specific"
+              }
+            ],
+            "answer": 2,
+            "explain": {
+              "ru": "Это свойство цели отсутствует или нарушено.",
+              "kk": "Мақсаттың бұл қасиеті жоқ немесе бұзылған.",
+              "en": "This property of the goal is missing or broken."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "C",
+            "q": {
+              "ru": "Цель: «За 3 месяца я выучу 300 английских слов по 15 минут в день, чтобы читать статьи по специальности». Чего не хватает?",
+              "kk": "Мақсат: «3 айда күніне 15 минут айналысып, 300 ағылшын сөзін үйренемін, мамандығым бойынша мақалаларды оқу үшін». Не жетіспейді?",
+              "en": "Goal: “In 3 months I will learn 300 English words, 15 minutes a day, to read articles in my field.” What is missing?"
+            },
+            "options": [
+              {
+                "ru": "Ничего: цель соответствует SMART",
+                "kk": "Ештеңе: мақсат SMART-қа сәйкес",
+                "en": "Nothing: the goal fits SMART"
+              },
+              {
+                "ru": "Достижимая",
+                "kk": "Қол жетімді",
+                "en": "Achievable"
+              },
+              {
+                "ru": "Ограниченная по времени",
+                "kk": "Уақытпен шектелген",
+                "en": "Time-bound"
+              },
+              {
+                "ru": "Измеримая",
+                "kk": "Өлшенетін",
+                "en": "Measurable"
+              }
+            ],
+            "answer": 0,
+            "explain": {
+              "ru": "Есть конкретика, число, срок, реалистичность и смысл.",
+              "kk": "Нақтылық, сан, мерзім, шынайылық және мән бар.",
+              "en": "It has specifics, a number, a deadline, realism and purpose."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "C",
+            "q": {
+              "ru": "Если цель не получилось выполнить, нужно отказаться от целей вообще.",
+              "kk": "Мақсатты орындай алмасаңыз, мақсат қоюдан мүлде бас тарту керек.",
+              "en": "If you could not reach a goal, you should give up on goals completely."
+            },
+            "answer": false,
+            "explain": {
+              "ru": "Лучше пересмотреть шаг или срок и продолжить.",
+              "kk": "Қадамды немесе мерзімді қайта қарап, жалғастырған жөн.",
+              "en": "It is better to adjust the step or the deadline and continue."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "habits",
+      "minutes": 10,
+      "title": {
+        "kk": "Әдеттер",
+        "ru": "Привычки",
+        "en": "Habits"
+      },
+      "content": {
+        "kk": [
+          {
+            "t": "p",
+            "x": "Әдет — сіз дерлік автоматты түрде орындайтын әрекет. Жақсы жаңалық: әдетке үйренуге болады."
+          },
+          {
+            "t": "img",
+            "src": "assets/img/habit-loop.svg",
+            "alt": {
+              "kk": "Әдет тізбегі: белгі → әрекет → сыйлық",
+              "ru": "Петля привычки: сигнал → действие → награда",
+              "en": "The habit loop: cue → routine → reward"
+            }
+          },
+          {
+            "t": "h",
+            "x": "Әдет тізбегі"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Белгі — әрекетті іске қосатын нәрсе (уақыт, орын, оқиға)",
+              "Әрекет — әдеттің өзі",
+              "Сыйлық — әдетті бекітетін жағымды нәтиже"
+            ]
+          },
+          {
+            "t": "p",
+            "x": "Мысал: таңғы астан кейін (белгі) 15 минут кітап оқисыз (әрекет) және күнтізбеге белгі қоясыз (сыйлық)."
+          },
+          {
+            "t": "h",
+            "x": "Әдетті қалай бекіту керек"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Өте кішкентай қадамнан бастаңыз (2–5 минут)",
+              "Оны бар әдетке байланыстырыңыз: «...-дан кейін мен...»",
+              "Тұрақты белгі таңдаңыз: бір уақыт, бір орын",
+              "Орындалғанын белгілеп отырыңыз: көрінетін прогресс мотивация береді",
+              "Бір күн жіберіп алсаңыз, келесі күні оралыңыз: бір жіберу прогресті жоймайды"
+            ]
+          },
+          {
+            "t": "tip",
+            "x": "Бәрін бірден өзгертуге уәде бермеңіз. Автоматқа айналған бір әдет бастап тастаған бес әдеттен пайдалы."
+          }
+        ],
+        "ru": [
+          {
+            "t": "p",
+            "x": "Привычка — действие, которое вы выполняете почти автоматически. Хорошая новость: привычкам можно научиться."
+          },
+          {
+            "t": "img",
+            "src": "assets/img/habit-loop.svg",
+            "alt": {
+              "kk": "Әдет тізбегі: белгі → әрекет → сыйлық",
+              "ru": "Петля привычки: сигнал → действие → награда",
+              "en": "The habit loop: cue → routine → reward"
+            }
+          },
+          {
+            "t": "h",
+            "x": "Петля привычки"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Сигнал — то, что запускает действие (время, место, событие)",
+              "Действие — сама привычка",
+              "Награда — приятный результат, который закрепляет привычку"
+            ]
+          },
+          {
+            "t": "p",
+            "x": "Пример: после завтрака (сигнал) вы 15 минут читаете (действие) и отмечаете галочку в календаре (награда)."
+          },
+          {
+            "t": "h",
+            "x": "Как закрепить привычку"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Начните с очень маленького шага (2–5 минут)",
+              "Привяжите её к уже существующей привычке: «после… я…»",
+              "Выберите постоянный сигнал: одно время и место",
+              "Отмечайте выполнение: видимый прогресс мотивирует",
+              "Если пропустили день, вернитесь на следующий: один пропуск не отменяет прогресс"
+            ]
+          },
+          {
+            "t": "tip",
+            "x": "Не обещайте себе изменить всё сразу. Одна новая привычка, доведённая до автоматизма, полезнее пяти начатых."
+          }
+        ],
+        "en": [
+          {
+            "t": "p",
+            "x": "A habit is an action you do almost automatically. The good news: habits can be learned."
+          },
+          {
+            "t": "img",
+            "src": "assets/img/habit-loop.svg",
+            "alt": {
+              "kk": "Әдет тізбегі: белгі → әрекет → сыйлық",
+              "ru": "Петля привычки: сигнал → действие → награда",
+              "en": "The habit loop: cue → routine → reward"
+            }
+          },
+          {
+            "t": "h",
+            "x": "The habit loop"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Cue: what triggers the action (a time, a place, an event)",
+              "Routine: the habit itself",
+              "Reward: a pleasant result that locks the habit in"
+            ]
+          },
+          {
+            "t": "p",
+            "x": "Example: after breakfast (cue) you read for 15 minutes (routine) and tick the calendar (reward)."
+          },
+          {
+            "t": "h",
+            "x": "How to make a habit stick"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Start with a very small step (2–5 minutes)",
+              "Attach it to an existing habit: “after…, I…”",
+              "Pick a steady cue: one time and one place",
+              "Track it: visible progress motivates",
+              "If you miss a day, return the next day: one miss does not cancel progress"
+            ]
+          },
+          {
+            "t": "tip",
+            "x": "Do not promise to change everything at once. One new habit made automatic beats five that were only started."
+          }
+        ]
+      },
+      "quiz": {
+        "title": {
+          "kk": "Практика: әдеттер",
+          "ru": "Практика: привычки",
+          "en": "Practice: habits"
+        },
+        "questions": [
+          {
+            "type": "choice",
+            "level": "A",
+            "q": {
+              "ru": "В петле привычки «после завтрака» — это...",
+              "kk": "Әдет тізбегінде «таңғы астан кейін» — бұл...",
+              "en": "In the habit loop, “after breakfast” is the..."
+            },
+            "options": [
+              {
+                "ru": "Действие",
+                "kk": "Әрекет",
+                "en": "Routine"
+              },
+              {
+                "ru": "Награда",
+                "kk": "Сыйлық",
+                "en": "Reward"
+              },
+              {
+                "ru": "Сигнал",
+                "kk": "Белгі",
+                "en": "Cue"
+              }
+            ],
+            "answer": 2,
+            "explain": {
+              "ru": "Сигнал запускает, действие — привычка, награда закрепляет.",
+              "kk": "Белгі іске қосады, әрекет — әдеттің өзі, сыйлық бекітеді.",
+              "en": "The cue starts it, the routine is the habit, the reward locks it in."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "A",
+            "q": {
+              "ru": "В петле привычки «читаю 15 минут» — это...",
+              "kk": "Әдет тізбегінде «15 минут оқимын» — бұл...",
+              "en": "In the habit loop, “I read for 15 minutes” is the..."
+            },
+            "options": [
+              {
+                "ru": "Сигнал",
+                "kk": "Белгі",
+                "en": "Cue"
+              },
+              {
+                "ru": "Награда",
+                "kk": "Сыйлық",
+                "en": "Reward"
+              },
+              {
+                "ru": "Действие",
+                "kk": "Әрекет",
+                "en": "Routine"
+              }
+            ],
+            "answer": 2,
+            "explain": {
+              "ru": "Сигнал запускает, действие — привычка, награда закрепляет.",
+              "kk": "Белгі іске қосады, әрекет — әдеттің өзі, сыйлық бекітеді.",
+              "en": "The cue starts it, the routine is the habit, the reward locks it in."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "A",
+            "q": {
+              "ru": "В петле привычки «ставлю галочку в календаре» — это...",
+              "kk": "Әдет тізбегінде «күнтізбеге белгі қоямын» — бұл...",
+              "en": "In the habit loop, “I tick the calendar” is the..."
+            },
+            "options": [
+              {
+                "ru": "Сигнал",
+                "kk": "Белгі",
+                "en": "Cue"
+              },
+              {
+                "ru": "Действие",
+                "kk": "Әрекет",
+                "en": "Routine"
+              },
+              {
+                "ru": "Награда",
+                "kk": "Сыйлық",
+                "en": "Reward"
+              }
+            ],
+            "answer": 2,
+            "explain": {
+              "ru": "Сигнал запускает, действие — привычка, награда закрепляет.",
+              "kk": "Белгі іске қосады, әрекет — әдеттің өзі, сыйлық бекітеді.",
+              "en": "The cue starts it, the routine is the habit, the reward locks it in."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "A",
+            "q": {
+              "ru": "В петле привычки «звонит будильник» — это...",
+              "kk": "Әдет тізбегінде «оятқыш шылдырлайды» — бұл...",
+              "en": "In the habit loop, “the alarm rings” is the..."
+            },
+            "options": [
+              {
+                "ru": "Действие",
+                "kk": "Әрекет",
+                "en": "Routine"
+              },
+              {
+                "ru": "Награда",
+                "kk": "Сыйлық",
+                "en": "Reward"
+              },
+              {
+                "ru": "Сигнал",
+                "kk": "Белгі",
+                "en": "Cue"
+              }
+            ],
+            "answer": 2,
+            "explain": {
+              "ru": "Сигнал запускает, действие — привычка, награда закрепляет.",
+              "kk": "Белгі іске қосады, әрекет — әдеттің өзі, сыйлық бекітеді.",
+              "en": "The cue starts it, the routine is the habit, the reward locks it in."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "A",
+            "q": {
+              "ru": "В петле привычки «приятное чувство после зарядки» — это...",
+              "kk": "Әдет тізбегінде «жаттығудан кейінгі жағымды сезім» — бұл...",
+              "en": "In the habit loop, “the good feeling after exercise” is the..."
+            },
+            "options": [
+              {
+                "ru": "Награда",
+                "kk": "Сыйлық",
+                "en": "Reward"
+              },
+              {
+                "ru": "Действие",
+                "kk": "Әрекет",
+                "en": "Routine"
+              },
+              {
+                "ru": "Сигнал",
+                "kk": "Белгі",
+                "en": "Cue"
+              }
+            ],
+            "answer": 0,
+            "explain": {
+              "ru": "Сигнал запускает, действие — привычка, награда закрепляет.",
+              "kk": "Белгі іске қосады, әрекет — әдеттің өзі, сыйлық бекітеді.",
+              "en": "The cue starts it, the routine is the habit, the reward locks it in."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "B",
+            "q": {
+              "ru": "Привычку лучше начинать с маленького шага.",
+              "kk": "Әдетті кішкентай қадамнан бастаған жөн.",
+              "en": "It is better to start a habit with a small step."
+            },
+            "answer": true,
+            "explain": {
+              "ru": "Маленький шаг легко выполнить каждый день.",
+              "kk": "Кішкентай қадамды күн сайын орындау оңай.",
+              "en": "A small step is easy to do every day."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "B",
+            "q": {
+              "ru": "Чтобы привычка закрепилась, сигнал должен быть постоянным.",
+              "kk": "Әдет бекуі үшін белгі тұрақты болуы керек.",
+              "en": "For a habit to stick, the cue should be consistent."
+            },
+            "answer": true,
+            "explain": {
+              "ru": "Одно время и место помогают запускать действие автоматически.",
+              "kk": "Бір уақыт пен орын әрекетті автоматты түрде іске қосуға көмектеседі.",
+              "en": "One time and place help start the action automatically."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "B",
+            "q": {
+              "ru": "Один пропущенный день полностью обнуляет прогресс.",
+              "kk": "Бір жіберілген күн прогресті толық жояды.",
+              "en": "One missed day wipes out all progress."
+            },
+            "answer": false,
+            "explain": {
+              "ru": "Нет: достаточно вернуться на следующий день.",
+              "kk": "Жоқ: келесі күні оралсаңыз жеткілікті.",
+              "en": "No: it is enough to return the next day."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "B",
+            "q": {
+              "ru": "Новую привычку удобно привязать к уже существующей.",
+              "kk": "Жаңа әдетті бар әдетке байлау ыңғайлы.",
+              "en": "It is convenient to attach a new habit to an existing one."
+            },
+            "answer": true,
+            "explain": {
+              "ru": "Уже привычное действие служит готовым сигналом.",
+              "kk": "Әдетті әрекет дайын белгі болады.",
+              "en": "An existing habit works as a ready-made cue."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "B",
+            "q": {
+              "ru": "Лучше сразу начать пять новых привычек.",
+              "kk": "Бірден бес жаңа әдеттен бастаған жөн.",
+              "en": "It is better to start five new habits at once."
+            },
+            "answer": false,
+            "explain": {
+              "ru": "Лучше довести до автоматизма одну.",
+              "kk": "Біреуін автоматқа жеткізген жөн.",
+              "en": "It is better to make one habit automatic."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "C",
+            "q": {
+              "ru": "Вы хотите начать читать каждый день. Какой план лучше?",
+              "kk": "Күнде оқуды бастағыңыз келеді. Қай жоспар жақсы?",
+              "en": "You want to start reading every day. Which plan is better?"
+            },
+            "options": [
+              {
+                "ru": "Читать по 2 часа, когда найдётся время",
+                "kk": "Уақыт табылғанда 2 сағаттан оқу",
+                "en": "Read for 2 hours whenever there is time"
+              },
+              {
+                "ru": "Каждый день в разное время по часу",
+                "kk": "Күн сайын әртүрлі уақытта бір сағаттан",
+                "en": "An hour a day at a different time every day"
+              },
+              {
+                "ru": "После ужина читать 10 минут и ставить галочку в календаре",
+                "kk": "Кешкі астан кейін 10 минут оқып, күнтізбеге белгі қою",
+                "en": "Read for 10 minutes after dinner and tick the calendar"
+              }
+            ],
+            "answer": 2,
+            "explain": {
+              "ru": "Малый шаг, постоянный сигнал и возвращение после пропуска.",
+              "kk": "Кішкентай қадам, тұрақты белгі және жіберіп алғаннан кейін оралу.",
+              "en": "A small step, a steady cue and a return after a miss."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "C",
+            "q": {
+              "ru": "Вы хотите делать зарядку. С чего лучше начать?",
+              "kk": "Жаттығу жасағыңыз келеді. Неден бастаған жөн?",
+              "en": "You want to start exercising. What is the best start?"
+            },
+            "options": [
+              {
+                "ru": "Сразу заниматься по часу шесть раз в неделю",
+                "kk": "Бірден аптасына алты рет бір сағаттан айналысу",
+                "en": "Train an hour, six times a week, from day one"
+              },
+              {
+                "ru": "Ждать, когда появится мотивация",
+                "kk": "Мотивация пайда болғанын күту",
+                "en": "Wait until motivation appears"
+              },
+              {
+                "ru": "После чистки зубов делать 5 минут зарядки",
+                "kk": "Тіс тазалағаннан кейін 5 минут жаттығу жасау",
+                "en": "Do 5 minutes of exercise right after brushing teeth"
+              }
+            ],
+            "answer": 2,
+            "explain": {
+              "ru": "Малый шаг, постоянный сигнал и возвращение после пропуска.",
+              "kk": "Кішкентай қадам, тұрақты белгі және жіберіп алғаннан кейін оралу.",
+              "en": "A small step, a steady cue and a return after a miss."
+            }
+          },
+          {
+            "type": "choice",
+            "level": "C",
+            "q": {
+              "ru": "Вы пропустили два дня подряд. Что лучше сделать?",
+              "kk": "Қатарынан екі күн жіберіп алдыңыз. Не істеген жөн?",
+              "en": "You missed two days in a row. What is best to do?"
+            },
+            "options": [
+              {
+                "ru": "Вернуться к привычке на следующий день",
+                "kk": "Келесі күні әдетке қайта оралу",
+                "en": "Return to the habit the next day"
+              },
+              {
+                "ru": "Через месяц начать заново с большим шагом",
+                "kk": "Бір айдан кейін үлкен қадаммен қайта бастау",
+                "en": "Start again in a month with a bigger step"
+              },
+              {
+                "ru": "Отказаться от привычки",
+                "kk": "Әдеттен бас тарту",
+                "en": "Give up the habit"
+              }
+            ],
+            "answer": 0,
+            "explain": {
+              "ru": "Малый шаг, постоянный сигнал и возвращение после пропуска.",
+              "kk": "Кішкентай қадам, тұрақты белгі және жіберіп алғаннан кейін оралу.",
+              "en": "A small step, a steady cue and a return after a miss."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "C",
+            "q": {
+              "ru": "Награда за привычку должна быть небольшой и приятной.",
+              "kk": "Әдет үшін сыйлық шағын әрі жағымды болуы керек.",
+              "en": "The reward for a habit should be small and pleasant."
+            },
+            "answer": true,
+            "explain": {
+              "ru": "Приятный итог закрепляет действие.",
+              "kk": "Жағымды нәтиже әрекетті бекітеді.",
+              "en": "A pleasant result locks the action in."
+            }
+          },
+          {
+            "type": "tf",
+            "level": "C",
+            "q": {
+              "ru": "Привычка закрепляется, только если делать её через силу и без отдыха.",
+              "kk": "Әдет тек күшпен әрі демалыссыз орындалғанда ғана бекиді.",
+              "en": "A habit sticks only if you do it by force and without rest."
+            },
+            "answer": false,
+            "explain": {
+              "ru": "Наоборот: маленькие и посильные шаги работают лучше.",
+              "kk": "Керісінше: кішкентай және орындалатын қадамдар жақсы жұмыс істейді.",
+              "en": "On the contrary, small doable steps work better."
+            }
+          }
+        ]
+      }
     }
   ],
   "quiz": {
