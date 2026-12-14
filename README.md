@@ -65,14 +65,6 @@ Free hosting with GitHub Pages: push the repository, then *Settings → Pages �
 - Some lessons (percentages, the first two lessons of the algorithms and learning-skills courses) share a course-level quiz instead of their own 15-task set.
 - Progress exists only in one browser unless the learner downloads a backup. There are no accounts or server. Code is organised so that a backend can later replace `js/store.js`.
 - Content is loaded by JavaScript, so search engines index it less well than server-rendered pages.
-- The logo is a placeholder sketch and category icons are emoji.
-- The name "Qazyna" has not been checked in a trademark database. This is an independent learning project, not affiliated with any government body or company.
-
-## Кратко по-русски
-
-**Qazyna** — многоязычная (қазақша · русский · English) образовательная платформа: курсы, библиотека, практика с задачами трёх уровней (A, B, C), XP, достижения, ежедневные задания и сохранение прогресса в браузере. Сайт статический: HTML, CSS и JavaScript без фреймворков. Запуск: Live Server в VS Code или `python3 -m http.server 8000`. Публикация: GitHub Pages. Инструкции по добавлению материалов лежат в папке `docs/`.
-
-Учебные тексты — демонстрационные: перед использованием проверьте их точность.
 
 ## License
 
